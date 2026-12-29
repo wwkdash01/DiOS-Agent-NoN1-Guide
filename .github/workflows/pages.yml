@@ -1,0 +1,47 @@
+name: Documentation
+on:
+  push:
+    branches: [main, docs/guide-v1]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: python3 tools/check.py
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: .vitepress/dist
+  deploy:
+    needs: build
+    if: >-
+      github.ref == 'refs/heads/main' ||
+      (github.event_name == 'push' && github.ref == 'refs/heads/docs/guide-v1' &&
+       github.event.created && github.event.head_commit.message == 'docs: 发布技术文档首版预览')
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v4

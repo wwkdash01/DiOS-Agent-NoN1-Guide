@@ -1,0 +1,22 @@
+:root {--vp-c-brand-1:#075b97;--vp-c-brand-2:#065c84;--vp-c-brand-3:#126995;--vp-c-bg-alt:#f6f8fa;--vp-font-family-base:Inter,"PingFang SC","Microsoft YaHei",sans-serif;}
+.dark {--vp-c-brand-1:#87ccf9;--vp-c-brand-2:#abdcff;--vp-c-bg-alt:#17191c}
+.vp-doc h1,.vp-doc h2,.vp-doc h3 {letter-spacing:0}
+.vp-doc h1 {font-size:clamp(23px,2.1vw,31px);line-height:1.42}
+.vp-doc h2 {font-size:21px;margin-top:30px;padding-top:18px}
+.vp-doc p,.vp-doc li {line-height:1.85}
+.vp-doc a {text-underline-offset:4px}
+.vp-doc table {display:table;width:100%;line-height:1.65}
+.vp-doc td,.vp-doc th {padding:10px 12px;overflow-wrap:anywhere;text-align:left}
+.vp-doc td:first-child {min-width:7em}
+.vp-doc img {margin:18px auto;height:auto;background:white;cursor:auto}
+.VPDoc.has-aside .content-container {max-width:850px}
+@media(max-width:760px){
+  .vp-doc table {display:block;overflow-x:auto}
+  .vp-doc td,.vp-doc th {min-width:9em}
+  .vp-doc td:nth-child(2){min-width:13em}
+}
+.vp-doc img {cursor:zoom-in}
+.diagram-view {margin:auto;border:0;border-radius:6px;padding:0 16px 16px;overflow:auto;max-width:96vw;max-height:94vh;background:white;color:#17324a}
+.diagram-view::backdrop {background:#0c192ac9}
+.diagram-view button {position:sticky;top:0;left:0;display:block;background:white;padding:10px 4px;font-size:14px;font-weight:600}
+.diagram-view img {max-width:none;width:max(760px,min(1200px,89vw));cursor:zoom-out}
