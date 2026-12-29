@@ -44,6 +44,6 @@
 
 ## 快速开始
 
-- **上游作者**先看[用户故事](product/README.md#用户故事)，再看[角色与需求](product/M1/requirements.md)。
-- **外部接入开发者**从[开发者手册](docs/README.md)开始。
-- **其他维护者**先看[工程规范](engineering/README.md)，再到 [GitHub Project](https://github.com/users/wwkdash01/projects/1) 查看任务与依赖。
+- **上游作者**　[用户故事](product/README.md#用户故事) · [角色与需求](product/M1/requirements.md)
+- **外部接入开发者**　[开发者手册](docs/README.md)
+- **其他维护者**　[工程规范](engineering/README.md) · [任务与依赖](https://github.com/users/wwkdash01/projects/1)
