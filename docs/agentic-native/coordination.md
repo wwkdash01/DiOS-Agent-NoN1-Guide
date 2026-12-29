@@ -38,6 +38,8 @@ if row["version"] != version or not permitted:
 | 记录已生效，页面尚未更新 | 重读记录并刷新视图。取消或关闭窗口不会撤销已完成的事务。 |
 | 批量操作部分完成 | 保留已完成项，仅处理具备继续条件的未完成项。结果未知的项须先查证。[分项续办演示](../examples/README.md#补齐条件后只续办未完成项) |
 
+[场景演示 · 回执中断后核实原操作](../examples/README.md#us-07-业务办理异常与恢复)
+
 ## 代码参考 · 丢失回执后的查证
 
 在个人清单中启用“模拟回执丢失”并直接创建一条记录。[请求适配器](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/web/src/workspace/api.ts#L30-L36)在收到成功响应后丢弃正文，工作区按原操作号查询回执。客户端只有在回执状态为 `committed` 且记录的操作号匹配时，才显示保存成功。

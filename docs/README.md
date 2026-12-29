@@ -14,6 +14,6 @@
 
 [Agentic Native 应用架构](agentic-native/README.md) · [前端组件设计与改造](agentic-native/components.md) · [前端布局与交互协调](agentic-native/layout.md) · [后端业务能力 MCP 化](agentic-native/mcp.md) · [身份认证与授权边界](agentic-native/authorization.md) · [操作一致性与异常恢复](agentic-native/coordination.md)
 
-## [参考改造案例](examples/README.md)
+## [参考案例](examples/README.md)
 
-[GDW 交互演示](examples/README.md) · [多行同步填写](examples/README.md#在多行表格中同步填写字段) · [逐行反馈结果](examples/README.md#批量处理时逐行显示结果) · [明细与汇总切换](examples/README.md#在对话里展开明细并切换汇总) · [保留输入并接管](examples/README.md#接管表单并保留已填内容) · [差异查看与返回](examples/README.md#从对话查看差异并返回原视图) · [仅续办未完成项](examples/README.md#补齐条件后只续办未完成项)
+[场景演示](examples/README.md) · [智能体创建与运行管理](examples/README.md#us-01-智能体创建与运行管理) · [应用接入凭据管理](examples/README.md#us-02-应用接入凭据管理) · [业务应用接入与管理](examples/README.md#us-03-业务应用接入与管理) · [应用助理 Agent 业务代办](examples/README.md#us-04-应用助理-agent-业务代办) · [通用 Agent 业务代办](examples/README.md#us-05-通用-agent-业务代办) · [业务操作确认与人工接管](examples/README.md#us-06-业务操作确认与人工接管) · [业务办理异常与恢复](examples/README.md#us-07-业务办理异常与恢复) · [智能体调用记录与执行追踪](examples/README.md#us-08-智能体调用记录与执行追踪)

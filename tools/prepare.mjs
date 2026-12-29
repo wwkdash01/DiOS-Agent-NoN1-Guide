@@ -12,14 +12,22 @@ const book = sections.map(([, title, start, contents], n) => {
   const id = dirname(start)
   const pages = [...contents.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(([,label,ref]) => {
     const [path,fragment] = ref.split('#')
-    const key = fragment ? slug(fragment) : path.replace(/\.md$/, '').replace('/README','/overview').replace('/','-')
-    if (anchors.has(ref)) throw Error('Duplicate entry: '+ref)
+    // Keep the public story URL independent of the Chinese heading on GitHub.
+    const key = fragment
+      ? slug(fragment).replace(/^(us-\d{2})-.+$/, '$1')
+      : path.replace(/\.md$/, '').replace('/README','/overview').replace('/','-')
+    if (anchors.has(ref) || [...anchors.values()].includes(key)) throw Error('Duplicate entry: '+ref)
     anchors.set(ref,key)
     return {label, ref, path, fragment, id:key}
   })
   if (pages[0]?.path !== start) throw Error('Missing chapter introduction: '+title)
   return {title,id,pages,number:'一二三四'[n]}
 })
+// Links from the adaptation guide can point to an individual scene within a story.
+for (const [,title] of source('examples/README.md').matchAll(/^### (.+)$/gm)) {
+  const key = slug(title)
+  anchors.set('examples/README.md#'+key,key)
+}
 if(book.length !== 4) throw Error('Expected four chapters in docs/README.md')
 rmSync(out,{force:true,recursive:true})
 mkdirSync(out)
@@ -36,9 +44,9 @@ function render({path,fragment,id},number) {
   if(path==='examples/README.md'){
     const [intro,...blocks] = text.split(/^## /m)
     if(!fragment) return intro.replace(/^# (.+)$/m,'**$1**').trim()
-    const block=blocks.find(s=>slug(s.split('\n')[0])===id)
+    const block=blocks.find(s=>slug(s.split('\n')[0])===fragment)
     if(!block) throw Error('Missing video chapter: '+id)
-    text='# '+block
+    text='# '+block.replace(/^US-\d{2} /,'').replace(/^### /gm,'## ')
   }
   text=text.replace(/^(##|###) /gm,'##$1 ')
            .replace(/^# (.+)$/m,(_,title)=>'### '+number+'　'+title+' {#'+id+'}')
@@ -50,8 +58,8 @@ function render({path,fragment,id},number) {
   // Use the linked GitHub thumbnail as the player poster. Keep original media bytes.
   text=text.replace(/^\[!\[([^\]]+)\]\(([^)]+\.(?:png|jpg))\)\]\(([^)]+\.mp4)\)$/gm,
     (_,alt,poster,video) => {
-      const base = '/'+dirname(path)+'/'
-      return '<video controls playsinline preload="none" aria-label="'+alt+'" poster="'+base+poster+'" src="'+base+video+'"></video>'
+      const asset = file => '/'+posix.join(dirname(path),file)
+      return '<video controls playsinline preload="none" aria-label="'+alt+'" poster="'+asset(poster)+'" src="'+asset(video)+'"></video>'
     })
   text=text.replace(/!\[([^\]]+)\]\(([^)]+\.(?:svg|png|jpg))\)/g,'![$1](/'+dirname(path)+'/$2)')
   return text.trim()

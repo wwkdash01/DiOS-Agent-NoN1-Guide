@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1098.51" height="629.09" viewBox="0 0 1098.51 629.09">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1098.51" height="687.09" viewBox="0 0 1098.51 687.09">
 <defs>
 <path id="font_1_46" d="M.81700137 .33676148C.81700137 .55659487 .6669922 .6855469 .46899415 .6855469H.038986207V.63853457H.14698792V.04699707H.038986207V0H.46998597C.6669922 0 .81700137 .12294006 .81700137 .33676148M.66999819 .33776856C.66999819 .22885132 .6579895 .17588806 .6259918 .13092041 .5779877 .06297302 .48999024 .04699707 .42900086 .04699707H.2829895V.63853457H.42900086C.49499513 .63853457 .5779877 .6195526 .6269989 .5496063 .6619873 .49864198 .66999819 .43069459 .66999819 .33776856Z"/>
 <path id="font_1_66" d="M.28599549 0V.04699707H.22399903V.4501953L.049987794 .4423828V.39537049C.10899353 .39537049 .115997318 .39537049 .115997318 .3563385V.04699707H.04699707V0L.16899109 .0029907227 .28599549 0M.23799134 .60728457C.23799134 .6502838 .20298767 .6852875 .1599884 .6852875 .116989139 .6852875 .08198547 .6502838 .08198547 .60728457 .08198547 .5642853 .116989139 .5292969 .1599884 .5292969 .20298767 .5292969 .23799134 .5642853 .23799134 .60728457Z"/>
@@ -611,4 +611,11 @@
 <use data-text="&#x901a;" xlink:href="#font_7_1441" transform="matrix(8.338725,0,0,-8.338725,990.1613,388.99043)" fill="#152b3b"/>
 <use data-text="&#x8fc7;" xlink:href="#font_7_1056" transform="matrix(8.338725,0,0,-8.338725,998.525,388.99043)" fill="#152b3b"/>
 <use data-text="]" xlink:href="#font_6_41" transform="matrix(8.369995,0,0,-8.369995,1006.9013,388.99043)" fill="#152b3b"/>
+<g id="legend" transform="translate(354 639.09)" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#152b3b">
+  <text y="25">执行端</text>
+  <rect x="80" width="136" height="36" rx="3" fill="#a9cafb"/>
+  <text x="148" y="25" text-anchor="middle">S 系统服务</text>
+  <rect x="228" width="162" height="36" rx="3" fill="#d9c4f4"/>
+  <text x="309" y="25" text-anchor="middle">W Web 客户端</text>
+</g>
 </svg>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="989.44" height="543.84" viewBox="0 0 989.44 543.84">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="989.44" height="601.84" viewBox="0 0 989.44 601.84">
 <title>US-05 通用 Agent 业务代办</title>
 <rect width="100%" height="100%" fill="white"/>
 <defs>
@@ -295,4 +295,13 @@
 <use data-text="&#x6ee1;" xlink:href="#font_7_1654" transform="matrix(16.67745,0,0,-16.67745,729.8062,239.66007)" fill="#152b3b"/>
 <use data-text="&#x8db3;" xlink:href="#font_7_2047" transform="matrix(16.67745,0,0,-16.67745,746.5504,239.66007)" fill="#152b3b"/>
 <use data-text="]" xlink:href="#font_6_41" transform="matrix(16.73999,0,0,-16.73999,763.29037,239.66007)" fill="#152b3b"/>
+<g id="legend" transform="translate(242 553.84)" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#152b3b">
+  <text y="25">执行端</text>
+  <rect x="80" width="136" height="36" rx="3" fill="#a9cafb"/>
+  <text x="148" y="25" text-anchor="middle">S 系统服务</text>
+  <rect x="228" width="154" height="36" rx="3" fill="#ffe176"/>
+  <text x="305" y="25" text-anchor="middle">D 桌面客户端</text>
+  <rect x="394" width="112" height="36" rx="3" fill="#f3aecd"/>
+  <text x="450" y="25" text-anchor="middle">A Agent</text>
+</g>
 </svg>

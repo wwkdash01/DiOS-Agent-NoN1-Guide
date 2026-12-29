@@ -87,9 +87,12 @@ dialog img {display:block;width:min(920px,90vw);min-width:615px;cursor:zoom-out}
 dialog button {display:block;position:sticky;top:0;left:0;padding:4px 8px;background:white}
 video {width:100%;max-height:70vh;aspect-ratio:32/23;display:block;border-radius:var(--radius);
   border:1px solid var(--rule);background:var(--bg)}
-video[src*="/product/media/"] {aspect-ratio:16/9}
+video[src*="/examples/0"] {aspect-ratio:8/5}
+video[src*="/product/media/"],video[src$="/03.mp4"] {aspect-ratio:16/9}
+video[src$="/multi.mp4"] {aspect-ratio:32/15}
+h3[id^="us-"]+p {margin-top:-8px;color:var(--sub);font-size:14px}
 details img[src*="/product/media/"] {width:calc(100% - 24px);padding:0;aspect-ratio:16/9}
-video+p {margin-top:9px;color:var(--sub);font-size:15px}
+p:has(>video)+p {margin-top:9px;color:var(--sub);font-size:15px}
 .not-found {padding-top:64px}
 @media(max-width:940px){
   nav div>a+a {margin-left:20px}
