@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 665" width="900" height="665" role="img" aria-labelledby="t d">
+  <title id="t">提交中断后的核对与恢复</title>
+  <desc id="d">应用核对原操作。已提交时返回原结果，明确未提交时由用户决定是否继续，未能确认时停止重试。</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#445e73"/></marker></defs>
+  <rect width="900" height="665" fill="#fff"/>
+  <rect width="900" height="50" fill="#edf3f8"/>
+  <path d="M1 1 H899 V664 H1Z M1 50H899 M300 1V664 M600 1V664" stroke="#b2c2cf" stroke-width="1.5" fill="none"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" text-anchor="middle" fill="#182e42">
+  <text x="150" y="32" font-weight="600">业务用户</text>
+  <text x="450" y="32" font-weight="600">发起端</text>
+  <text x="750" y="32" font-weight="600">业务应用</text>
+  <circle cx="450" cy="77" r="8"/>
+  <rect x="330" y="108" width="240" height="48" rx="9" fill="#eaf4ff" stroke="#627987" stroke-width="1.5"/>
+  <text x="450" y="139">识别提交响应中断</text>
+  <rect x="630" y="108" width="240" height="48" rx="9" fill="#e5f6f0" stroke="#627987" stroke-width="1.5"/>
+  <text x="750" y="139">复核本人当前权限</text>
+  <path d="M750 196l20 15 -20 15 -20 -15Z" stroke="#445e73" stroke-width="2" fill="#fff"/>
+  <text x="654" y="202" font-size="17" fill="#31576a">[无权]</text>
+  <rect x="330" y="187" width="240" height="48" rx="9" fill="#eaf4ff" stroke="#627987" stroke-width="1.5"/>
+  <text x="450" y="218">停止披露与办理</text>
+  <circle cx="267" cy="211" r="11" fill="white" stroke="#32495e" stroke-width="2"/><circle cx="267" cy="211" r="7"/>
+  <text x="820" y="255" font-size="17" fill="#31576a">[有权]</text>
+  <rect x="630" y="276" width="240" height="48" rx="9" fill="#e5f6f0" stroke="#627987" stroke-width="1.5"/>
+  <text x="750" y="307">按原操作核实业务记录</text>
+  <path d="M750 376l20 15 -20 15 -20 -15Z" stroke="#445e73" stroke-width="2" fill="#fff"/>
+  <text x="655" y="379" font-size="17" fill="#31576a">[已提交]</text>
+  <rect x="330" y="367" width="240" height="48" rx="9" fill="#eaf4ff" stroke="#627987" stroke-width="1.5"/>
+  <text x="450" y="398">返回原笔结果</text>
+  <rect x="50" y="367" width="240" height="48" rx="9" fill="#fff5da" stroke="#627987" stroke-width="1.5"/>
+  <text x="170" y="398">核对已保存的内容</text>
+  <circle cx="24" cy="391" r="11" fill="white" stroke="#32495e" stroke-width="2"/><circle cx="24" cy="391" r="7"/>
+  <text x="675" y="480" font-size="17" fill="#31576a">[已确认未提交]</text>
+  <rect x="330" y="468" width="240" height="48" rx="9" fill="#eaf4ff" stroke="#627987" stroke-width="1.5"/>
+  <text x="450" y="499">说明缺口与可选操作</text>
+  <rect x="30" y="468" width="240" height="48" rx="9" fill="#fff5da" stroke="#627987" stroke-width="1.5"/>
+  <text x="150" y="499">决定是否重新办理</text>
+  <rect x="30" y="573" width="240" height="48" rx="9" fill="#fff5da" stroke="#627987" stroke-width="1.5"/>
+  <text x="150" y="604">继续时重新发起申请</text>
+  <circle cx="150" cy="646" r="11" fill="white" stroke="#32495e" stroke-width="2"/><circle cx="150" cy="646" r="7"/>
+  <text x="667" y="584" font-size="17" fill="#31576a">[结果未明]</text>
+  <rect x="330" y="573" width="240" height="48" rx="9" fill="#eaf4ff" stroke="#627987" stroke-width="1.5"/>
+  <text x="450" y="604">停止重试并标记待核实</text>
+  <circle cx="450" cy="646" r="11" fill="white" stroke="#32495e" stroke-width="2"/><circle cx="450" cy="646" r="7"/>
+  <path d="M450 85V107" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M570 132H629" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M750 156V195" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M730 211H571" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M330 211H279" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M750 226V275" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M750 324V375" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M730 391H571" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M330 391H291" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M50 391H36" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M750 406V492H571" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M330 492H271" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M150 516V572" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M150 621V634" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M770 391H876V597H571" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M450 621V634" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+</svg>

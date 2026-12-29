@@ -1,0 +1,14 @@
+{
+  "name": "dios-agent-non1-guide",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/prepare.mjs && vitepress build",
+    "preview": "vitepress preview",
+    "dev": "node tools/prepare.mjs && vitepress dev"
+  },
+  "devDependencies": {
+    "github-slugger": "2.0.0",
+    "vitepress": "1.6.4"
+  }
+}

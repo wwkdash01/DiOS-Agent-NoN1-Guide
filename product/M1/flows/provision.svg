@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 724" width="900" height="724" role="img" aria-labelledby="t d">
+  <title id="t">智能体服务开通与应用接入</title>
+  <desc id="d">管理员启动或复用服务。凭据生效后，应用管理员验证连接。验证失败不覆盖原有配置。</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#445e73"/></marker></defs>
+  <rect width="900" height="724" fill="#fff"/>
+  <rect width="900" height="50" fill="#edf3f8"/>
+  <path d="M1 1 H899 V723 H1Z M1 50H899 M300 1V723 M600 1V723" stroke="#b2c2cf" stroke-width="1.5" fill="none"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" text-anchor="middle" fill="#182e42">
+  <text x="150" y="32" font-weight="600">DiOS 管理员</text>
+  <text x="450" y="32" font-weight="600">DiOS 平台</text>
+  <text x="750" y="32" font-weight="600">业务应用管理员</text>
+  <circle cx="150" cy="77" r="8"/>
+  <rect x="30" y="108" width="240" height="48" rx="9" fill="#fff5da" stroke="#627987" stroke-width="1.5"/>
+  <text x="150" y="139">创建或选择智能体</text>
+  <rect x="330" y="108" width="240" height="48" rx="9" fill="#eaf4ff" stroke="#627987" stroke-width="1.5"/>
+  <text x="450" y="139">核对服务运行状态</text>
+  <path d="M450 184l20 15 -20 15 -20 -15Z" stroke="#445e73" stroke-width="2" fill="#fff"/>
+  <text x="233" y="189" font-size="17" fill="#31576a">[尚未启动]</text>
+  <rect x="30" y="235" width="240" height="48" rx="9" fill="#fff5da" stroke="#627987" stroke-width="1.5"/>
+  <text x="150" y="266">启动服务并确认就绪</text>
+  <text x="505" y="263" font-size="17" fill="#31576a">[已就绪]</text>
+  <path d="M450 303l20 15 -20 15 -20 -15Z" stroke="#445e73" stroke-width="2" fill="#fff"/>
+  <rect x="30" y="357" width="240" height="48" rx="9" fill="#fff5da" stroke="#627987" stroke-width="1.5"/>
+  <text x="150" y="388">为指定应用申请凭据</text>
+  <rect x="330" y="431" width="240" height="48" rx="9" fill="#eaf4ff" stroke="#627987" stroke-width="1.5"/>
+  <text x="450" y="462">签发并核实凭据状态</text>
+  <text x="675" y="421" font-size="17" fill="#31576a">[已生效并交付]</text>
+  <rect x="630" y="431" width="240" height="48" rx="9" fill="#e5f6f0" stroke="#627987" stroke-width="1.5"/>
+  <text x="750" y="462">填写接入参数并验证</text>
+  <rect x="330" y="511" width="240" height="48" rx="9" fill="#eaf4ff" stroke="#627987" stroke-width="1.5"/>
+  <text x="450" y="542">核验目标服务与凭据</text>
+  <path d="M450 583l20 15 -20 15 -20 -15Z" stroke="#445e73" stroke-width="2" fill="#fff"/>
+  <text x="548" y="587" font-size="17" fill="#31576a">[成功]</text>
+  <rect x="610" y="574" width="240" height="48" rx="9" fill="#e5f6f0" stroke="#627987" stroke-width="1.5"/>
+  <text x="730" y="605">保存并启用连接</text>
+  <circle cx="877" cy="598" r="11" fill="white" stroke="#32495e" stroke-width="2"/><circle cx="877" cy="598" r="7"/>
+  <text x="548" y="664" font-size="17" fill="#31576a">[失败]</text>
+  <rect x="610" y="651" width="240" height="48" rx="9" fill="#e5f6f0" stroke="#627987" stroke-width="1.5"/>
+  <text x="730" y="682">保留配置并核对原因</text>
+  <circle cx="877" cy="675" r="11" fill="white" stroke="#32495e" stroke-width="2"/><circle cx="877" cy="675" r="7"/>
+  <path d="M150 85V107" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M270 132H329" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M450 156V183" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M430 199H150V234" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M450 214V302" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M270 259H327V318H429" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M450 333V341H150V356" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M150 405V455H329" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M570 455H629" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M750 479V535H571" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M450 559V582" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M470 598H609" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M850 598H865" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M450 613V675H609" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M850 675H865" fill="none" stroke="#445e73" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+</svg>

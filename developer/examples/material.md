@@ -1,8 +1,10 @@
 # 创建本人的私有物料
 
-[开发者手册](../README.md) · [适用版本](../../versions/README.md)
+[开发者手册](../README.md) · [适用版本](../../CHANGELOG.md)
 
 > **业务应用原生接口 · 需要能维护本人资料的销售账号**
+
+本节的 `/api/v1/base/private-materials` 由示例装箱应用提供。调用前需部署提供该接口的业务应用。DiOS 和 DiAgent 均不提供此业务端点。
 
 ## 从完整规格创建
 
@@ -64,4 +66,4 @@ Idempotency-Key: <本次创建的唯一请求键>
 
 [页面身份与撤权](page.md)
 
-本批验证　[GE2](../../acceptance/M1/G2.2/business.md#ge2由本人从空白表单创建)
+本批验证　[GE2](../../evidence/M1/G2.2/business.md#ge2由本人从空白表单创建)

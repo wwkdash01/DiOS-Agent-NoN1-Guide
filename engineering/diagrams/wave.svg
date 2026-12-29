@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="557" viewBox="0 0 940 557" role="img" aria-labelledby="title desc">
+<title id="title">单波十二步与三次审阅</title><desc id="desc">按步骤顺序执行。项目决策人审批计划、初审整波成果、终审交付。退回按影响范围修订。</desc>
+<defs>
+<marker id="arr" markerHeight="7" markerWidth="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#40586e"/></marker>
+<marker id="msg" markerHeight="7" markerWidth="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="white" stroke="#40586e"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" fill="#1f2937" text-anchor="middle">
+<rect x="10" y="12" width="920" height="120" rx="0" fill="white" stroke="#ced7e0" stroke-width="1.6"/>
+<rect x="10" y="12" width="70" height="120" rx="0" fill="#f6f8fa" stroke="#ced7e0" stroke-width="1.6"/>
+<text x="45" y="78.1" font-size="18" fill="#40586e" font-weight="500">计划</text>
+<rect x="10" y="150" width="920" height="120" rx="0" fill="white" stroke="#ced7e0" stroke-width="1.6"/>
+<rect x="10" y="150" width="70" height="120" rx="0" fill="#f6f8fa" stroke="#ced7e0" stroke-width="1.6"/>
+<text x="45" y="216.1" font-size="18" fill="#40586e" font-weight="500">开发</text>
+<rect x="10" y="288" width="920" height="120" rx="0" fill="white" stroke="#ced7e0" stroke-width="1.6"/>
+<rect x="10" y="288" width="70" height="120" rx="0" fill="#f6f8fa" stroke="#ced7e0" stroke-width="1.6"/>
+<text x="45" y="354.1" font-size="18" fill="#40586e" font-weight="500">实测</text>
+<rect x="10" y="426" width="920" height="120" rx="0" fill="white" stroke="#ced7e0" stroke-width="1.6"/>
+<rect x="10" y="426" width="70" height="120" rx="0" fill="#f6f8fa" stroke="#ced7e0" stroke-width="1.6"/>
+<text x="45" y="492.1" font-size="18" fill="#40586e" font-weight="500">交付</text>
+<circle cx="108" cy="72" r="10" fill="white" stroke="#40586e" stroke-width="2"/>
+<path d="M118 72H147" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="149" y="39" width="162" height="66" rx="10" fill="#f6f8fa" stroke="#587187" stroke-width="1.6"/>
+<text x="230" y="64.4" font-size="16" fill="#587187" font-weight="600">01　协调方</text>
+<text x="230" y="89.5" font-size="19" fill="#1f2937" font-weight="500">核基线与环境</text>
+<rect x="404" y="39" width="162" height="66" rx="10" fill="#f6f8fa" stroke="#587187" stroke-width="1.6"/>
+<text x="485" y="64.4" font-size="16" fill="#587187" font-weight="600">02　开发方</text>
+<text x="485" y="89.5" font-size="19" fill="#1f2937" font-weight="500">设计与文档影响</text>
+<rect x="659" y="39" width="162" height="66" rx="10" fill="#fff2d9" stroke="#ac6515" stroke-width="1.6"/>
+<text x="740" y="64.4" font-size="16" fill="#ac6515" font-weight="600">03　决策人</text>
+<text x="740" y="89.5" font-size="19" fill="#1f2937" font-weight="500">审批开发计划</text>
+<rect x="659" y="177" width="162" height="66" rx="10" fill="#f6f8fa" stroke="#587187" stroke-width="1.6"/>
+<text x="740" y="202.4" font-size="16" fill="#587187" font-weight="600">04　开发方</text>
+<text x="740" y="227.5" font-size="19" fill="#1f2937" font-weight="500">按功能原子提交</text>
+<rect x="404" y="177" width="162" height="66" rx="10" fill="#f6f8fa" stroke="#587187" stroke-width="1.6"/>
+<text x="485" y="202.4" font-size="16" fill="#587187" font-weight="600">05　开发方</text>
+<text x="485" y="227.5" font-size="19" fill="#1f2937" font-weight="500">复审并集成</text>
+<rect x="169" y="177" width="162" height="66" rx="10" fill="#fff2d9" stroke="#ac6515" stroke-width="1.6"/>
+<text x="250" y="202.4" font-size="16" fill="#ac6515" font-weight="600">06　决策人</text>
+<text x="250" y="227.5" font-size="19" fill="#1f2937" font-weight="500">初审整波成果</text>
+<rect x="149" y="315" width="162" height="66" rx="10" fill="#e7f2ff" stroke="#2672b6" stroke-width="1.6"/>
+<text x="230" y="340.4" font-size="16" fill="#2672b6" font-weight="600">07　独立方</text>
+<text x="230" y="365.5" font-size="19" fill="#1f2937" font-weight="500">对抗与手册实测</text>
+<rect x="404" y="315" width="162" height="66" rx="10" fill="#f6f8fa" stroke="#587187" stroke-width="1.6"/>
+<text x="485" y="340.4" font-size="16" fill="#587187" font-weight="600">08　开发方</text>
+<text x="485" y="365.5" font-size="19" fill="#1f2937" font-weight="500">部署受验版本</text>
+<rect x="659" y="315" width="162" height="66" rx="10" fill="#f6f8fa" stroke="#587187" stroke-width="1.6"/>
+<text x="740" y="340.4" font-size="16" fill="#587187" font-weight="600">09　开发方</text>
+<text x="740" y="365.5" font-size="19" fill="#1f2937" font-weight="500">核实用户操作</text>
+<rect x="659" y="453" width="162" height="66" rx="10" fill="#f6f8fa" stroke="#587187" stroke-width="1.6"/>
+<text x="740" y="478.4" font-size="16" fill="#587187" font-weight="600">10　开发与规划方</text>
+<text x="740" y="503.5" font-size="19" fill="#1f2937" font-weight="500">校准计划与材料</text>
+<rect x="404" y="453" width="162" height="66" rx="10" fill="#fff2d9" stroke="#ac6515" stroke-width="1.6"/>
+<text x="485" y="478.4" font-size="16" fill="#ac6515" font-weight="600">11　决策人</text>
+<text x="485" y="503.5" font-size="19" fill="#1f2937" font-weight="500">终审交付</text>
+<rect x="149" y="453" width="162" height="66" rx="10" fill="#f6f8fa" stroke="#587187" stroke-width="1.6"/>
+<text x="230" y="478.4" font-size="16" fill="#587187" font-weight="600">12　协调方</text>
+<text x="230" y="503.5" font-size="19" fill="#1f2937" font-weight="500">按权交付与回读</text>
+<path d="M311 72H402" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M566 72H657" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M311 348H402" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M566 348H657" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M821 72H848" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M849 72l21 -21l21 21l-21 21Z" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M863 65l14 14M863 79l14 -14" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M870 93V210H823" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M870 51V21H485V37" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="846" y="40.8" font-size="14" fill="#1f2937" font-weight="500">退回</text>
+<text x="894" y="113.4" font-size="16" fill="#1f2937" font-weight="500">批准</text>
+<path d="M659 210H568" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M404 210H333" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M169 210H140" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M98 210l21 -21l21 21l-21 21Z" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M112 203l14 14M112 217l14 -14" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M119 189V156H740V175" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="366" y="185.1" font-size="15" fill="#1f2937" font-weight="500">退回</text>
+<path d="M119 231V348H147" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="143" y="257.4" font-size="16" fill="#1f2937" font-weight="500">通过</text>
+<path d="M740 381V449" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="811" y="402.4" font-size="16" fill="#1f2937" font-weight="500">实操通过</text>
+<path d="M659 486H568" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M404 486H380" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M337 486l21 -21l21 21l-21 21Z" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M351 479l14 14M351 493l14 -14" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M358 465V437H705V451" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="610" y="458.8" font-size="14" fill="#1f2937" font-weight="500">材料退回</text>
+<path d="M337 486H313" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="345" y="523.1" font-size="15" fill="#1f2937" font-weight="500">批准</text>
+<path d="M149 486H124" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
+<circle cx="111" cy="486" r="11" fill="white" stroke="#40586e" stroke-width="4"/>
+</g></svg>

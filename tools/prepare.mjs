@@ -1,0 +1,34 @@
+import {readFileSync,writeFileSync,mkdirSync,readdirSync,rmSync,copyFileSync} from 'node:fs'
+import {join,dirname} from 'node:path'
+// Render the same chapters on GitHub and Pages. Only the generated directory is replaced.
+const out = '.site'
+rmSync(out,{force:true,recursive:true})
+const chapters={}
+function add(file){
+  const target=file.replace(/README\.md$/,'index.md')
+  mkdirSync(join(out,dirname(target)),{recursive:true})
+  if(!file.endsWith('.md')) {
+    if(/\.(svg|png|jpe?g|webp|mp4)$/i.test(file)) copyFileSync(file,join(out,target))
+    return
+  }
+  let s=readFileSync(file,'utf8')
+  const title=s.match(/^# (.+)$/m)?.[1]
+  if(!title) throw new Error('Missing title in '+file)
+  chapters[target.slice(0,-3)]=title
+  // Keep in-repository navigation on GitHub. On Pages the sidebar supplies it.
+  s=s.replace(/^(# .+\n\n)\[项目首页\].*\n\n/,'$1')
+     .replace(/\]\(([^)\s:]*?)README\.md(?=[)#])/g,']($1index.md')
+     .replace(/^.*\[在线文档\]\(https.*$/m,'')
+  writeFileSync(join(out,target),s)
+}
+function walk(dir){
+  for(const f of readdirSync(dir,{withFileTypes:true})){
+    const name=join(dir,f.name)
+    if(f.isDirectory()) walk(name)
+    else if(f.isFile()) add(name)
+  }
+}
+add('README.md')
+add('CHANGELOG.md')
+for(const d of ['product','architecture','developer','engineering','evidence']) walk(d)
+writeFileSync(out+'/chapters.json',JSON.stringify(chapters))
