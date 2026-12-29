@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="359" viewBox="0 0 720 359" role="img" aria-labelledby="title">
+<title id="title">纯问答的一轮调用</title>
+<defs><marker id="arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4 0 8Z" fill="#204b6d"/></marker></defs>
+<rect width="720" height="359" fill="#f7f9fd" rx="14"/>
+<g font-family="system-ui, sans-serif" text-anchor="middle" font-size="17" fill="#142b49">
+<path d="M100 56V339" stroke="#a4b2c7" stroke-width="1.5" stroke-dasharray="5 5"/>
+<rect x="18" y="18" width="164" height="40" rx="8" fill="#dceaff"/>
+<text x="100" y="44" font-weight="600">应用后端</text>
+<path d="M620 56V339" stroke="#a4b2c7" stroke-width="1.5" stroke-dasharray="5 5"/>
+<rect x="538" y="18" width="164" height="40" rx="8" fill="#d8f2ed"/>
+<text x="620" y="44" font-weight="600">DiOS Service</text>
+<text x="360" y="97">提交请求 · 应用身份、本人委托、会话与输入</text>
+<path d="M100 108H620" stroke="#1a5cb7"  stroke-width="2" marker-end="url(#arrow)"/>
+<text x="360" y="152">受理请求 · 返回平台轮号</text>
+<path d="M620 163H100" stroke="#087365" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="360" y="207">开始执行</text>
+<path d="M620 218H100" stroke="#087365" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="360" y="262">答复开始 → 正文片段 → 答复结束</text>
+<path d="M620 273H100" stroke="#087365" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="360" y="317">返回本轮执行结论</text>
+<path d="M620 328H100" stroke="#087365" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#arrow)"/>
+</g></svg>
