@@ -6,11 +6,11 @@
 
 | 里程碑 | 主要目标 | 当前阶段 | 开发进度 | 接收进度 |
 |---|---|---|---:|---:|
-| [M1](product/README.md#m1) | Agentic Native 应用改造，支持应用内助理与个人 Agent 直连 | [G2.2 · 待终审](#m1-建设全景) | **3/65** | **1/65** |
+| [M1](product/README.md#m1) | Agentic Native 应用改造，支持应用内助理与个人 Agent 直连 | [G2.2 · 已完成内部交付](#m1-建设全景) | **11/65** | **1/65** |
 | M2 | — | G0 · 产品设计中 | — | — |
 | M3 | — | G0 · 产品设计中 | — | — |
 
-截至 2026-12-29，G2.1 已完成内部交付。G2.2 已完成分项复验，候选变更尚未合入。受管派发、个人 Agent 直连写入与人工接管仍待端到端联验。
+截至 2026-12-30，上游已接收 DiOS [#101](https://github.com/HQIT/DiOS/pull/101)。DiOS [#117](https://github.com/HQIT/DiOS/pull/117)、[#118](https://github.com/HQIT/DiOS/pull/118)、[#119](https://github.com/HQIT/DiOS/pull/119) 和 DiAgent [#27](https://github.com/HQIT/DiAgent/pull/27)、[#28](https://github.com/HQIT/DiAgent/pull/28) 正在评审。受管派发、个人 Agent 直连写入与人工接管仍待端到端联验。
 
 ## 系统职责
 
@@ -23,13 +23,13 @@
 
 ## M1 建设全景
 
-![M1 业务应用、DiOS 与 DiAgent 的目标架构与建设进度](assets/M1.png)
+![M1 业务应用、DiOS 与 DiAgent 的目标架构与交付索引](assets/M1.png)
 
-| 建设范围 | G2.2 候选内容 | 开发进度 | 接收进度 |
+| 建设范围 | G2.2 内部交付内容 | 开发进度 | 接收进度 |
 |---|---|---:|---:|
 | 业务应用 | 本人身份、调岗撤权与本人创建记录 | — | — |
-| [DiOS](https://github.com/wwkdash01/DiOS/issues/1) | 调用登记与关闭、主体绑定与撤权、身份目录、本人委托和配置隔离 | 1/45 | 1/45 |
-| [DiAgent](https://github.com/wwkdash01/DiAgent/issues/1) | 模型响应分片校验、单答复与会话历史 | 2/20 | 0/20 |
+| [DiOS](https://github.com/wwkdash01/DiOS/issues/1) | 调用登记与关闭、主体绑定与撤权、身份目录、本人委托和配置隔离 | 7/45 | 1/45 |
+| [DiAgent](https://github.com/wwkdash01/DiAgent/issues/1) | 模型响应分片校验、单答复与会话历史 | 4/20 | 0/20 |
 
 [GitHub Project](https://github.com/users/wwkdash01/projects/1) 按公开增量编号去重。开发进度统计开发仓已合入项，接收进度统计上游已合入项。业务应用不计入公开分母，已接收的[应用绑定 #105](https://github.com/HQIT/DiOS/pull/105)单列。
 
