@@ -4,6 +4,16 @@
 
 这项改造可以独立于 DiOS 实施。后端通过 MCP 向获准的 Agent 提供业务操作，前端用原有组件和布局呈现结果。个人 Agent 可以在本人授权后直连应用 MCP。应用内受管助理由应用后端发起委托。
 
+## 运行参考应用
+
+[个人清单](https://github.com/wwkdash01/agentic-native-example)用一张表单和一份列表演示改造过程。按[启动说明](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/README.md#启动)运行后，打开两个窗口。在一个窗口里编辑草稿，在另一个窗口中选择“预览创建”，观察原草稿如何保留。接管后修改标题并保存，两个窗口应显示同一条新记录。
+
+![个人清单的人工入口、MCP 工具、共用业务逻辑和页面状态同步](checklist.svg)
+
+人工表单通过 HTTP 保存。演示面板由服务端启动[本地 MCP 客户端](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/demo/client.py#L12-L41)，通过标准输入输出调用清单工具。两个入口都调用 [Checklist](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/server/domain/checklist.py#L84-L170)，按本人身份和操作号关联同一份 SQLite 记录。页面通过 SSE 接收本人状态快照。
+
+示例使用两个可切换的合成身份和固定输入，独立运行，无需模型服务。生产接入应使用应用自己的登录、授权与审计机制。第三章的 GDW 视频另行展示批量处理与复杂视图等设计原型。
+
 ## 选择改造范围
 
 从一项用户已经能够完成的工作入手。例如，用户可以筛选记录、核算数据，也可以直接提供完整资料创建一条记录。列出每项动作所需的输入、允许操作的对象、成功依据和用户需要做的决定。

@@ -22,6 +22,40 @@
 4. 保留完整业务事务。保存记录、关联必要数据和防重检查继续由原业务处理，避免让 Agent 逐步拼接底层写入。
 5. 返回允许披露的结构化事实。应用内对话可以显示卡片，个人 Agent 可以显示文字或表格。
 
+## 将同一项创建操作开放给 MCP
+
+个人清单的 HTTP 和 MCP 入口都把数据交给 `Checklist.create`。人工接管后的保存额外携带预览版本。MCP 的直接创建工具不接受接管版本，也不接收用户身份字段。
+
+**[HTTP 入口](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/server/http/app.py#L102-L105)**
+
+```python
+@app.post("/api/items")
+def create(body: Save, store=Depends(current)):
+    return store.create(body, body.version)
+```
+
+**[MCP 工具](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/server/mcp/app.py#L48-L52)**
+
+```python
+@server.tool()
+@checked
+def create_item(operation_id: OperationId, title: Title, note: Note = "") -> dict[str, Any]:
+    """Directly create one item. Reuse the operation ID when retrying."""
+    return current().create(Draft(operation_id=operation_id, title=title, note=note))
+```
+
+`current()` 从工具进程绑定的演示身份构造业务对象。[同一事务中的创建与防重](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/server/domain/checklist.py#L143-L159)对相同操作号、相同内容返回原记录，对同号异参拒绝写入。若需要本人确认，调用 `preview_item` 提出建议，用户再从原表单确认或接管。
+
+在示例仓根目录激活虚拟环境后，可以直接调用工具。第二次创建沿用原操作号，核对返回的记录 ID 应保持相同。
+
+```bash
+python -m demo.client create --user alice --operation-id guide-01
+python -m demo.client create --user alice --operation-id guide-01
+python -m demo.client receipt --user alice --operation-id guide-01
+```
+
+[HTTP 与 MCP 共用业务逻辑的测试](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/tests/test_checklist.py#L32-L42)还核对了查询不产生写入、人工新增的记录可经 MCP 读取。
+
 ## 两种调用来源
 
 **个人直连**由用户独立授权个人 Agent 访问应用 MCP。应用核对企业身份及本人权限，结果返回原客户端。页面离线也不改变业务规则。

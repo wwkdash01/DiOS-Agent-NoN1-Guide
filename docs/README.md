@@ -12,4 +12,4 @@
 
 ## [参考改造案例](examples/README.md)
 
-[GDW 交互演示](examples/README.md) · [表单接管](examples/README.md#在原表单接手填写) · [批量进度](examples/README.md#在导入面板查看进度) · [方案对比](examples/README.md#从方案对比返回工作区)
+[GDW 交互演示](examples/README.md) · [多行同步填写](examples/README.md#在多行表格中同步填写字段) · [逐行反馈结果](examples/README.md#批量处理时逐行显示结果) · [明细与汇总切换](examples/README.md#在对话里展开明细并切换汇总) · [保留输入并接管](examples/README.md#接管表单并保留已填内容) · [差异查看与返回](examples/README.md#从对话查看差异并返回原视图) · [仅续办未完成项](examples/README.md#补齐条件后只续办未完成项)

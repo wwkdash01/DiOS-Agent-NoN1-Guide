@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="410" viewBox="0 0 760 410" role="img" aria-labelledby="title desc">
+  <title id="title">个人清单的操作入口与结果同步</title>
+  <desc id="desc">人工表单经 HTTP，演示客户端经 MCP，调用相同的清单业务逻辑。每个进程使用同一份 SQLite 数据。页面从 HTTP 服务订阅本人的状态快照。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#3d60cf" d="M0 0L8 4 0 8Z"/></marker>
+  </defs>
+  <g fill="#fff" stroke="#d8dee9" stroke-width="1.5">
+    <rect x="90" y="22" width="250" height="56" rx="7"/>
+    <rect x="420" y="22" width="250" height="56" rx="7"/>
+    <rect x="90" y="129" width="250" height="56" rx="7"/>
+    <rect x="420" y="129" width="250" height="56" rx="7"/>
+    <rect x="90" y="245" width="580" height="70" rx="7" fill="#f5f7fa"/>
+    <rect x="222" y="350" width="316" height="44" rx="7"/>
+  </g>
+  <g fill="none" stroke="#3d60cf" stroke-width="1.65" marker-end="url(#arrow)">
+    <path d="M215 78V128"/><path d="M545 78V128"/>
+    <path d="M215 185V244"/><path d="M545 185V244"/>
+    <path d="M380 315V349"/>
+    <path d="M90 157H36V50H89" stroke-dasharray="6 4"/>
+  </g>
+  <g font-family="system-ui,sans-serif" font-size="17" text-anchor="middle" fill="#1d293d">
+    <text x="215" y="56">React 表单与列表</text><text x="545" y="56">演示客户端</text>
+    <text x="215" y="163">FastAPI · HTTP 入口</text><text x="545" y="163">MCP 工具</text>
+    <text x="380" y="272" font-weight="600">Checklist · 共用业务逻辑</text>
+    <text x="380" y="299" font-size="15" fill="#56647a">身份范围、字段校验、操作号与版本检查</text>
+    <text x="380" y="378">SQLite · 操作状态与已提交记录</text>
+    <g font-size="14" fill="#284da7">
+      <text x="57" y="108">SSE</text>
+      <text x="274" y="108">保存 / 接管</text><text x="607" y="108">MCP stdio</text>
+      <text x="266" y="218">会话身份</text><text x="608" y="218">进程绑定身份</text>
+    </g>
+  </g>
+</svg>

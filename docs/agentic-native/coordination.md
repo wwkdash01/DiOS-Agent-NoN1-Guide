@@ -31,3 +31,21 @@
 | 批量操作只成功一部分 | 保留成功项，将明确失败项和待核实项分开 |
 
 检查改造效果时，用同一用户分别从人工入口和 Agent 入口办理，比较可见范围、业务记录和实际生效次数。即使助理不可用，用户仍应能通过原页面独立完成工作。
+
+## 复现保存回执丢失
+
+在个人清单中勾选“模拟回执丢失”，再选择“直接创建”。[请求适配器](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/web/src/workspace/api.ts#L29-L39)会在读取成功响应正文前将它丢弃。工作区使用原操作号查证结果。
+
+```ts
+const result = await request<Receipt>(route(id), user)
+if (result.status === 'cancelled') {
+  setUnknown(undefined)
+  setMessage('已查证原代办已取消，未创建记录。')
+} else {
+  accept(result, id, manual, true)
+}
+```
+
+核实后页面应只多一条记录。展开“记录信息”可查看操作号。若查证失败，保留原操作号供用户再次核对。示例只模拟丢失成功响应，未模拟服务崩溃。参见[回执查证测试](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/tests/test_checklist.py#L127-L134)和[确认与接管竞争测试](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/tests/test_checklist.py#L113-L126)。
+
+批量操作中每一项都需要单独判断。参见[分项续办演示](../examples/README.md#补齐条件后只续办未完成项)。
