@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="712" height="683" viewBox="0 0 712 683" role="img" aria-label="外部应用发现并提交任务，轮询任务状态，按结果下载或确认取消">
+ <defs>
+<marker id="arrow" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto">
+<path d="M0 0L8 4 0 8Z" fill="#385591"/>
+</marker>
+</defs>
+ <g font-family="system-ui, sans-serif" font-size="15" fill="#1d293d" text-anchor="middle">
+<rect x="25" y="8" width="168" height="41" rx="6" fill="#f5f7fa" stroke="#d8dee9"/>
+<text x="109" y="34" font-weight="600">外部应用</text>
+<path d="M109 49V666" stroke="#9cabc1" stroke-dasharray="5 4"/>
+<rect x="519" y="8" width="168" height="41" rx="6" fill="#f5f7fa" stroke="#d8dee9"/>
+<text x="603" y="34" font-weight="600">DiOS Runtime</text>
+<path d="M603 49V666" stroke="#9cabc1" stroke-dasharray="5 4"/>
+<rect x="23" y="219" width="666" height="109" fill="none" stroke="#9baac0"/>
+<path d="M23 219h67l-10 25H23Z" stroke="#9baac0" fill="#f5f7fa"/>
+<text font-size="13" font-weight="600" x="52" y="236">loop</text>
+<text x="356" y="238" font-size="13" fill="#56647a">[ 任务尚未结束 ]</text>
+<rect x="23" y="346" width="666" height="144" fill="none" stroke="#9baac0"/>
+<path d="M23 346h67l-10 25H23Z" stroke="#9baac0" fill="#f5f7fa"/>
+<text font-size="13" font-weight="600" x="52" y="363">opt</text>
+<text x="356" y="365" font-size="13" fill="#56647a">[ 用户请求取消 ]</text>
+<rect x="23" y="511" width="666" height="151" fill="none" stroke="#9baac0"/>
+<path d="M23 511h67l-10 25H23Z" stroke="#9baac0" fill="#f5f7fa"/>
+<text font-size="13" font-weight="600" x="52" y="528">opt</text>
+<text x="356" y="530" font-size="13" fill="#56647a">[ 任务成功且有权读取成果 ]</text>
+<text x="356" y="77">GET　读取 Agent Card</text>
+<path d="M109 85H603" stroke="#385591" stroke-width="1.5"  marker-end="url(#arrow)"/>
+<text x="356" y="116">返回 RPC 地址和支持的能力</text>
+<path d="M603 124H109" stroke="#385591" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="356" y="155">message/send　提交一条消息</text>
+<path d="M109 163H603" stroke="#385591" stroke-width="1.5"  marker-end="url(#arrow)"/>
+<text x="356" y="194">返回 Task，保存 result.id</text>
+<path d="M603 202H109" stroke="#385591" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="356" y="268">tasks/get　查询原任务</text>
+<path d="M109 276H603" stroke="#385591" stroke-width="1.5"  marker-end="url(#arrow)"/>
+<text x="356" y="306">返回当前状态及可见成果</text>
+<path d="M603 314H109" stroke="#385591" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="356" y="393">tasks/cancel　请求取消</text>
+<path d="M109 401H603" stroke="#385591" stroke-width="1.5"  marker-end="url(#arrow)"/>
+<text x="356" y="430">返回当前状态，可能仍在执行</text>
+<path d="M603 438H109" stroke="#385591" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="356" y="467">tasks/get　尚未结束时继续核对</text>
+<path d="M109 475H603" stroke="#385591" stroke-width="1.5"  marker-end="url(#arrow)"/>
+<text x="356" y="569">GET　使用响应中的下载地址</text>
+<path d="M109 577H603" stroke="#385591" stroke-width="1.5"  marker-end="url(#arrow)"/>
+<text x="356" y="620">重新鉴权，返回文件内容</text>
+<path d="M603 628H109" stroke="#385591" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+</g>
+</svg>

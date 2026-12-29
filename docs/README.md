@@ -1,15 +1,15 @@
-# 开发者手册
+# DiOS 开发者手册
 
-为业务应用接入 DiOS Service，或通过 MCP 向 Agent 开放已有业务能力。
+外部应用接入与 Agentic Native 改造指南
 
 ## [外部接口参考](dios/README.md)
 
-查看 DiOS Service 调用时序、事件格式与断线恢复方式。
+[DiOS A2A 任务接口](dios/README.md) · [获取智能体名片](dios/card.md) · [提交任务](dios/send.md) · [查询任务](dios/get.md) · [取消任务](dios/cancel.md) · [下载成果](dios/download.md)
 
 ## [优化适配指南](agentic-native/README.md)
 
-从前端组件、页面布局到后端 MCP，了解 Agentic Native 应用改造方法。
+[Agentic Native 应用改造](agentic-native/README.md) · [前端组件改造](agentic-native/components.md) · [页面布局与人工接管](agentic-native/layout.md) · [后端 MCP 改造](agentic-native/mcp.md) · [前后端协同](agentic-native/coordination.md)
 
 ## [参考改造案例](examples/README.md)
 
-观看 GDW 交互原型，直观了解表单接管、批量进度和方案对比。
+[GDW 交互演示](examples/README.md) · [表单接管](examples/README.md#在原表单接手填写) · [批量进度](examples/README.md#在导入面板查看进度) · [方案对比](examples/README.md#从方案对比返回工作区)
