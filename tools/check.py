@@ -36,6 +36,16 @@ for path,page in data.items():
    bad.append((path,ref))
   elif u.fragment and dst in data and unquote(u.fragment) not in data[dst].ids:
    bad.append((path,ref))
+# GitHub Markdown links directly to the published case, bypassing VitePress.
+product=Path('product')
+site='https://wwkdash01.github.io'+base
+for story in sorted((product/'M1').glob('US-*.md')):
+ anchor=story.stem.lower()
+ link=site+'#'+anchor
+ for source in (product/'README.md',story):
+  total+=1
+  if ']('+link+')' not in source.read_text() or anchor not in data[base+'index.html'].ids:
+   bad.append((str(source),link))
 print(len(data),'pages incl. 404,',total,'references,',len(bad),'errors')
 for row in bad[:15]:print(*row)
 sys.exit(bool(bad))
