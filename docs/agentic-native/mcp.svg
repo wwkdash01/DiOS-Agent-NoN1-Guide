@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 698" width="960" height="698" role="img" aria-labelledby="label desc">
+<title id="label">应用 MCP 与原业务操作的衔接</title><desc id="desc">个人 Agent 与受管回调分别认证，共用应用业务鉴权。Tool 按业务动作组织，读取直接返回结构化事实，写入经过操作协调。人工提交复用同一业务模块。</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4 0 8Z" fill="#365abb"/></marker>
+  <marker id="return" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4 0 8Z" fill="#56647a"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" fill="#1d293d" text-anchor="middle">
+<g>
+  <rect x="28" y="16" width="272" height="74" rx="7" fill="#fff" stroke="#8696ae" stroke-dasharray="6 4" stroke-width="1.6"/>
+  <text x="164" y="47" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">个人 Agent</text>
+  <text x="164" y="74" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">本人独立授权</text>
+</g>
+<g>
+  <rect x="344" y="16" width="272" height="74" rx="7" fill="#fff" stroke="#8696ae" stroke-dasharray="6 4" stroke-width="1.6"/>
+  <text x="480" y="47" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">DiOS 工具回调</text>
+  <text x="480" y="74" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">受当前轮次约束</text>
+</g>
+<g>
+  <rect x="660" y="16" width="272" height="74" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="796" y="47" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">业务页面</text>
+  <text x="796" y="74" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">人工操作</text>
+</g>
+<rect x="12" y="130" width="620" height="380" fill="#f5f7fb" stroke="#d1daea" stroke-width="1.4" rx="10"/>
+  <text x="30" y="162" font-size="19" font-weight="600" fill="#334868" text-anchor="start">应用 MCP</text>
+<g>
+  <rect x="28" y="188" width="272" height="70" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="164" y="217" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">个人授权核验</text>
+  <text x="164" y="244" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">身份来源 · 本人映射</text>
+</g>
+<g>
+  <rect x="344" y="188" width="272" height="70" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="480" y="217" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">受管委托核验</text>
+  <text x="480" y="244" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">调用来源 · 当轮本人委托</text>
+</g>
+<g>
+  <rect x="28" y="306" width="588" height="72" rx="7" fill="#eaf0ff" stroke="#7e99d9" stroke-width="1.6"/>
+  <text x="322" y="336" font-size="20" font-weight="600" fill="#254aa3" text-anchor="middle">应用业务鉴权</text>
+  <text x="322" y="363" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">本人、组织、目标对象与动作范围</text>
+</g>
+<g>
+  <rect x="28" y="421" width="272" height="65" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="164" y="447.5" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">只读工具</text>
+  <text x="164" y="474.5" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">查询 · 筛选 · 核算</text>
+</g>
+<g>
+  <rect x="344" y="421" width="272" height="65" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="480" y="447.5" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">写入工具</text>
+  <text x="480" y="474.5" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">新增 · 修改等原生操作</text>
+</g>
+<g>
+  <rect x="344" y="529" width="272" height="54" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="480" y="563" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">操作协调与提交裁决</text>
+</g>
+<g>
+  <rect x="660" y="529" width="272" height="54" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="796" y="563" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">原有业务接口</text>
+</g>
+<g>
+  <rect x="28" y="614" width="904" height="70" rx="7" fill="#eaf0ff" stroke="#7e99d9" stroke-width="1.6"/>
+  <text x="480" y="643" font-size="20" font-weight="600" fill="#254aa3" text-anchor="middle">原业务模块</text>
+  <text x="480" y="670" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">复核当前权限与对象版本，执行原有校验、事务、防重与结果查询</text>
+</g>
+<path d="M164 90V188" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M480 90V188" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M164 258V306" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M480 258V306" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M164 378V421" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M480 378V421" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M164 486V614" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M480 486V529" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M480 583V614" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M796 90V529" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M796 583V614" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="810" y="219" font-size="17" font-weight="500" fill="#334868" text-anchor="start">沿用登录身份</text>
+  <text x="810" y="390" font-size="17" font-weight="500" fill="#334868" text-anchor="start">沿用人工流程</text>
+  <text x="178" y="561" font-size="16" font-weight="400" fill="#334868" text-anchor="start">读取结果</text>
+</g></svg>

@@ -8,7 +8,7 @@
 
 ## [优化适配指南](agentic-native/README.md)
 
-[Agentic Native 应用改造](agentic-native/README.md) · [前端组件改造](agentic-native/components.md) · [页面布局与人工接管](agentic-native/layout.md) · [后端 MCP 改造](agentic-native/mcp.md) · [前后端协同](agentic-native/coordination.md)
+[Agentic Native 应用架构](agentic-native/README.md) · [前端组件设计与改造](agentic-native/components.md) · [前端布局与交互协调](agentic-native/layout.md) · [后端业务能力 MCP 化](agentic-native/mcp.md) · [身份认证与授权边界](agentic-native/authorization.md) · [操作一致性与异常恢复](agentic-native/coordination.md)
 
 ## [参考改造案例](examples/README.md)
 
