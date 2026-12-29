@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 681" width="960" height="681" role="img" aria-labelledby="label desc">
+<title id="label">应用内对话与业务页面协同</title><desc id="desc">应用 Runtime 向会话组件传递获准的 AG-UI 事件。操作协调通过 SSE 向本人的参与页发送预览，页面单独反馈接管与完成。服务端复核提交资格，业务结果按权限刷新。</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4 0 8Z" fill="#365abb"/></marker>
+  <marker id="return" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4 0 8Z" fill="#56647a"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" fill="#1d293d" text-anchor="middle">
+<rect x="12" y="14" width="936" height="247" fill="#f5f7fb" stroke="#d1daea" stroke-width="1.4" rx="10"/>
+  <text x="30" y="46" font-size="19" font-weight="600" fill="#334868" text-anchor="start">应用前端 · 当前用户</text>
+<rect x="12" y="345" width="936" height="316" fill="#f5f7fb" stroke="#d1daea" stroke-width="1.4" rx="10"/>
+  <text x="30" y="377" font-size="19" font-weight="600" fill="#334868" text-anchor="start">应用后端</text>
+<g>
+  <rect x="36" y="82" width="244" height="76" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="158" y="114" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">助理对话</text>
+  <text x="158" y="141" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">答复 · 结果卡片 · 选择</text>
+</g>
+<g>
+  <rect x="353" y="82" width="250" height="76" rx="7" fill="#eaf0ff" stroke="#7e99d9" stroke-width="1.6"/>
+  <text x="478" y="114" font-size="20" font-weight="600" fill="#254aa3" text-anchor="middle">页面一 · 原生表单</text>
+  <text x="478" y="141" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">预览、确认或接管</text>
+</g>
+<g>
+  <rect x="672" y="82" width="250" height="76" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="797" y="114" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">页面二 · 列表与详情</text>
+  <text x="797" y="141" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">独立判断是否参与</text>
+</g>
+<g>
+  <rect x="353" y="196" width="569" height="45" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="637.5" y="225.5" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">工作区布局 · 保护输入、焦点与草稿</text>
+</g>
+<g>
+  <rect x="36" y="406" width="244" height="74" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="158" y="437" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">应用 Runtime</text>
+  <text x="158" y="464" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">会话受理 · 事件转换</text>
+</g>
+<g>
+  <rect x="353" y="406" width="569" height="74" rx="7" fill="#eaf0ff" stroke="#7e99d9" stroke-width="1.6"/>
+  <text x="637.5" y="437" font-size="20" font-weight="600" fill="#254aa3" text-anchor="middle">本人连接与参与页</text>
+  <text x="637.5" y="464" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">关联操作号、页面和当前身份</text>
+</g>
+<g>
+  <rect x="353" y="555" width="250" height="76" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="478" y="587" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">操作协调</text>
+  <text x="478" y="614" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">接管互斥 · 提交资格</text>
+</g>
+<g>
+  <rect x="672" y="555" width="250" height="76" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="797" y="587" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">原业务模块</text>
+  <text x="797" y="614" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">权限复核 · 事务与回执</text>
+</g>
+<path d="M145 158V406" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="160" y="290" font-size="16" font-weight="400" fill="#334868" text-anchor="start">会话请求</text>
+  <text x="160" y="313" font-size="16" font-weight="400" fill="#334868" text-anchor="start">AG-UI 事件</text>
+<path d="M404 406V241" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M740 406V241" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M404 196V158" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M740 196V158" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M545 158V196" stroke="#56647a" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<path d="M858 158V196" stroke="#56647a" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<path d="M545 241V406" stroke="#56647a" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<path d="M858 241V406" stroke="#56647a" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#return)"/>
+  <text x="468" y="293" font-size="16" font-weight="400" fill="#56647a" text-anchor="middle">↑ 本人预览</text>
+  <text x="468" y="316" font-size="16" font-weight="400" fill="#56647a" text-anchor="middle">SSE 下行</text>
+  <text x="797" y="293" font-size="16" font-weight="400" fill="#56647a" text-anchor="middle">↓ 完成与接管</text>
+  <text x="797" y="316" font-size="16" font-weight="400" fill="#56647a" text-anchor="middle">HTTP 上行</text>
+<path d="M478 480V555" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="494" y="524" font-size="16" font-weight="400" fill="#334868" text-anchor="start">汇总与裁决</text>
+<path d="M603 593H672" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M797 555V480" stroke="#56647a" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#return)"/>
+  <text x="812" y="522" font-size="16" font-weight="400" fill="#334868" text-anchor="start">业务结果</text>
+  <text x="153" y="562" font-size="17" font-weight="600" fill="#334868" text-anchor="middle">对话流与页面同步</text>
+  <text x="153" y="590" font-size="16" font-weight="400" fill="#56647a" text-anchor="middle">按不同权限交付</text>
+  <text x="153" y="617" font-size="16" font-weight="400" fill="#56647a" text-anchor="middle">恢复读取不触发提交</text>
+</g></svg>

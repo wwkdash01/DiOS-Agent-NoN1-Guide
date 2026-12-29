@@ -1,40 +1,46 @@
-# 前后端协同
+# 操作一致性与异常恢复
 
-一次代办可能同时出现在对话、表单和多个窗口中。让各端引用同一项业务操作，提交资格和最终结果由应用核实。
+一次业务操作可以经历多次网络请求，也可能同时呈现在多个页面。应用应在首次提交前建立可恢复的操作关联，以同一份业务记录判断操作是否生效。
 
-## 确认与授权
+## 前后端协同与操作标识
 
-| 调用方式 | 写入前 | 写入后 |
+| 标识 | 关联范围 | 用途 |
 |---|---|---|
-| 受管助理 · 手动确认 | 在受控页面列出对象、动作、关键变更与次数，等待本人确认 | 依据原操作的实际记录回显 |
-| 受管助理 · 完全访问 | 省去逐笔确认，仍核验本轮执行许可、业务权限和必要审批 | 返回同样可复核的业务结果 |
-| 个人 Agent 直连 | 按企业身份、本人授权和应用规则办理 | 将结构化结果返回原调用端 |
+| 请求号与轮次标识 | 一次用户请求及受管执行 | 定位原轮次、恢复读取，区分重复传输与新的请求。 |
+| 工具调用标识 | 本轮中的一次工具调用 | 对应工具提议和回执。同名同参的两次调用仍需分别处理。 |
+| 业务操作号 | 本人发起的一次业务变更 | 关联预览、确认、提交与结果查证。重试沿用原操作号。 |
+| 操作版本 | 同一操作的某次状态 | 拒绝已失效的确认、接管或迟到反馈。 |
 
-手动确认时，如果修改了目标对象、关键内容或执行次数，需要重新确认。没有可供本人确认的页面时保持等待。模型生成的“已确认”文字不能替代用户的实际操作。
+用户在两个窗口打开同一份预览时，两页看到的是同一项业务操作。窗口 A 先完成接管后，窗口 B 即使已经显示“确认创建”，其旧版本确认也必须失效。
 
-## 一次保存的先后顺序
+## 提交与接管的互斥规则
 
-1. **准备**。根据目标记录和当前值生成变更预览，保留原业务操作的关联信息。
-2. **确认**。根据调用方式取得必要决定。等待期间不占用业务写事务。
-3. **提交**。核对当前用户、对象、权限及预览是否仍有效。同一操作只允许一个提交方。
-4. **回显**。收到业务结果后更新表单和对话。其他窗口同步结果，无需再次提交。
+预览期间不持有业务写事务。提交方进入事务后重新检查本人权限、目标对象、操作版本及已确认内容，再调用原业务逻辑。事务成功后，应用以可查证的回执更新各端视图。
 
-个人 Agent 发起操作时，如果从一开始就没有页面参与，且满足独立办理条件，可由后端完成。若页面已经参与又全部离开，按[页面接管规则](layout.md)处理。
+[参考实现的状态转换](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/server/domain/checklist.py#L160-L170)将版本核对与状态修改放在同一事务内。确认和接管同时到达时，先成功的变更会使另一方持有的版本失效。
 
-## 中断后如何决定下一步
+```python
+permitted = row["status"] == "pending" or (row["status"] == "taken" and action == "cancel")
+if row["version"] != version or not permitted:
+    raise Conflict("操作已由其他页面处理，请重新读取")
+```
 
-| 当前事实 | 安全的后续动作 |
+示例中，`pending` 表示等待决定，`taken` 表示已接管。接管后的人工保存携带新版本，进入[创建逻辑](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/server/domain/checklist.py#L143-L158)。已保存的操作进入 `committed`，已取消的操作进入 `cancelled`。另见[并发确认与接管测试](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/tests/test_checklist.py#L113-L126)。
+
+## 按提交阶段恢复
+
+| 已确认的事实 | 处理方式 |
 |---|---|
-| 用户已接手，确认尚未提交 | 取消自动提交，保留草稿 |
-| 已发送但没有回执 | 按原业务操作查询记录、归属和生效次数 |
-| 已经生效，界面未更新 | 刷新对应记录，补充结果提示 |
-| 批量操作只成功一部分 | 保留成功项，将明确失败项和待核实项分开 |
+| 从未有页面参与，且允许独立办理 | 在授权和业务条件满足时由后端直接办理。连接服务异常不能当作无人参与。 |
+| 部分参与页失联，尚未提交 | 排除已失联页面。只有确认原提交未发出、旧资格已失效且仍有合格原参与页时，才可重新选择提交方。 |
+| 最后一个可提交页退出，确认尚未提交 | 撤销原资格并中断操作。页面恢复后不自动续办，也不转入后台补交。 |
+| 请求可能已经发出，但回执丢失 | 只读查证原操作的状态、记录归属与生效次数。未查明前不重新提交。 |
+| 记录已生效，页面尚未更新 | 重读记录并刷新视图。取消或关闭窗口不会撤销已完成的事务。 |
+| 批量操作部分完成 | 保留已完成项，仅处理具备继续条件的未完成项。结果未知的项须先查证。[分项续办演示](../examples/README.md#补齐条件后只续办未完成项) |
 
-检查改造效果时，用同一用户分别从人工入口和 Agent 入口办理，比较可见范围、业务记录和实际生效次数。即使助理不可用，用户仍应能通过原页面独立完成工作。
+## 代码参考 · 丢失回执后的查证
 
-## 复现保存回执丢失
-
-在个人清单中勾选“模拟回执丢失”，再选择“直接创建”。[请求适配器](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/web/src/workspace/api.ts#L29-L39)会在读取成功响应正文前将它丢弃。工作区使用原操作号查证结果。
+在个人清单中启用“模拟回执丢失”并直接创建一条记录。[请求适配器](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/web/src/workspace/api.ts#L30-L36)在收到成功响应后丢弃正文，工作区按原操作号查询回执。客户端只有在回执状态为 `committed` 且记录的操作号匹配时，才显示保存成功。
 
 ```ts
 const result = await request<Receipt>(route(id), user)
@@ -46,6 +52,16 @@ if (result.status === 'cancelled') {
 }
 ```
 
-核实后页面应只多一条记录。展开“记录信息”可查看操作号。若查证失败，保留原操作号供用户再次核对。示例只模拟丢失成功响应，未模拟服务崩溃。参见[回执查证测试](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/tests/test_checklist.py#L127-L134)和[确认与接管竞争测试](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/tests/test_checklist.py#L113-L126)。
+[查证与结果处理](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/web/src/workspace/Checklist.tsx#L51-L77)保留无法核实的操作号供再次查询。此示例验证成功回执丢失后的处理，不覆盖服务崩溃或跨库恢复。
 
-批量操作中每一项都需要单独判断。参见[分项续办演示](../examples/README.md#补齐条件后只续办未完成项)。
+## 复核重复提交
+
+在参考仓根目录激活虚拟环境后，连续执行以下命令。两次创建使用相同身份、操作号和内容，返回的记录 ID 应当一致。第三条命令只读取原结果。
+
+```bash
+python -m demo.client create --user alice --operation-id guide-01
+python -m demo.client create --user alice --operation-id guide-01
+python -m demo.client receipt --user alice --operation-id guide-01
+```
+
+[并发防重测试](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/tests/test_checklist.py#L61-L68)核对同一操作只生成一条记录，并拒绝同号异参的写入。[MCP 回执恢复测试](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/tests/test_checklist.py#L127-L133)核对查证过程没有再次写入。

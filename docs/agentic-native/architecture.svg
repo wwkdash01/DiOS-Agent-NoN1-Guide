@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 816" width="960" height="816" role="img" aria-labelledby="label desc">
+<title id="label">Agentic Native 应用架构</title><desc id="desc">人工通过业务页面办理，个人 Agent 经本人授权直连应用 MCP。应用内助理通过应用 Runtime 委托 DiOS Service，DiAgent 执行后按需使用受控工具通道回调应用 MCP。业务操作由原应用核验权限并提交。</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4 0 8Z" fill="#365abb"/></marker>
+  <marker id="return" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4 0 8Z" fill="#56647a"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" fill="#1d293d" text-anchor="middle">
+<rect x="12" y="12" width="340" height="790" fill="#f5f7fb" stroke="#d1daea" stroke-width="1.4" rx="10"/>
+  <text x="30" y="44" font-size="19" font-weight="600" fill="#334868" text-anchor="start">业务应用</text>
+<rect x="372" y="12" width="278" height="688" fill="#f5f7fb" stroke="#d1daea" stroke-width="1.4" rx="10"/>
+  <text x="390" y="44" font-size="19" font-weight="600" fill="#334868" text-anchor="start">DiOS · 受管运行</text>
+<rect x="670" y="247" width="278" height="337" fill="#f5f7fb" stroke="#d1daea" stroke-width="1.4" rx="10"/>
+  <text x="688" y="279" font-size="19" font-weight="600" fill="#334868" text-anchor="start">DiAgent · Service</text>
+<g>
+  <rect x="62" y="66" width="240" height="72" rx="7" fill="#eaf0ff" stroke="#7e99d9" stroke-width="1.6"/>
+  <text x="182" y="96" font-size="20" font-weight="600" fill="#254aa3" text-anchor="middle">业务页面</text>
+  <text x="182" y="123" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">原生控件与应用内助理</text>
+</g>
+<g>
+  <rect x="62" y="190" width="240" height="72" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="182" y="220" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">应用 Runtime</text>
+  <text x="182" y="247" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">受理请求 · 转换 AG-UI</text>
+</g>
+<g>
+  <rect x="392" y="66" width="238" height="72" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="511" y="96" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">能力配置</text>
+  <text x="511" y="123" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">模型配置 · 按需启用工具</text>
+</g>
+<g>
+  <rect x="392" y="190" width="238" height="72" rx="7" fill="#eaf0ff" stroke="#7e99d9" stroke-width="1.6"/>
+  <text x="511" y="220" font-size="20" font-weight="600" fill="#254aa3" text-anchor="middle">应用接入</text>
+  <text x="511" y="247" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">核验连接、委托与执行许可</text>
+</g>
+<g>
+  <rect x="392" y="306" width="238" height="72" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="511" y="336" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">Worker · Service 执行</text>
+  <text x="511" y="363" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">关联本轮调用与结果</text>
+</g>
+<g>
+  <rect x="392" y="410" width="238" height="60" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="511" y="434" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">共享实例治理</text>
+  <text x="511" y="461" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">按轮隔离与释放</text>
+</g>
+<g>
+  <rect x="690" y="306" width="238" height="72" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="809" y="336" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">Service Adapter</text>
+  <text x="809" y="363" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">协议与框架事件转换</text>
+</g>
+<g>
+  <rect x="690" y="410" width="238" height="60" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="809" y="434" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">框架执行</text>
+  <text x="809" y="461" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">按部署选择框架</text>
+</g>
+<g>
+  <rect x="690" y="499" width="238" height="65" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="809" y="525.5" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">本轮资源访问</text>
+  <text x="809" y="552.5" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">分别请求模型与工具</text>
+</g>
+<g>
+  <rect x="392" y="499" width="238" height="65" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="511" y="525.5" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">E2AG 工具授权</text>
+  <text x="511" y="552.5" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">按操作的实际效果授权</text>
+</g>
+<g>
+  <rect x="392" y="607" width="238" height="72" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="511" y="637" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">工具回调</text>
+  <text x="511" y="664" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">握手与调用分别授权</text>
+</g>
+<g>
+  <rect x="62" y="607" width="240" height="72" rx="7" fill="#eaf0ff" stroke="#7e99d9" stroke-width="1.6"/>
+  <text x="182" y="637" font-size="20" font-weight="600" fill="#254aa3" text-anchor="middle">应用 MCP</text>
+  <text x="182" y="664" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">复用原有业务操作</text>
+</g>
+<g>
+  <rect x="62" y="718" width="240" height="66" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="182" y="745" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">业务与权限</text>
+  <text x="182" y="772" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">对象校验 · 事务 · 记录</text>
+</g>
+<g>
+  <rect x="62" y="386" width="240" height="76" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="182" y="419" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">页面同步</text>
+</g>
+<g>
+  <rect x="690" y="597" width="238" height="65" rx="7" fill="#fff" stroke="#b6c5db" stroke-width="1.6"/>
+  <text x="809" y="623.5" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">DiOS 模型通道</text>
+  <text x="809" y="650.5" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">仅访问获准模型</text>
+</g>
+<g>
+  <rect x="690" y="711" width="238" height="63" rx="7" fill="#fff" stroke="#8696ae" stroke-dasharray="6 4" stroke-width="1.6"/>
+  <text x="809" y="749.5" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">外部模型服务</text>
+</g>
+<g>
+  <rect x="392" y="718" width="238" height="66" rx="7" fill="#fff" stroke="#8696ae" stroke-dasharray="6 4" stroke-width="1.6"/>
+  <text x="511" y="745" font-size="20" font-weight="600" fill="#1d293d" text-anchor="middle">外部个人 Agent</text>
+  <text x="511" y="772" font-size="16" font-weight="400" fill="#485b75" text-anchor="middle">本人授权 · 独立直连</text>
+</g>
+<path d="M182 138V190" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="196" y="170" font-size="16" font-weight="400" fill="#465d7b" text-anchor="start">对话与事件</text>
+<path d="M302 226H392" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M511 138V190" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M511 262V306" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M511 378V410" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M630 342H690" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M809 378V410" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M809 470V499" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M690 531H630" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M511 564V607" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M392 643H302" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M182 679V718" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M809 564V597" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M809 662V711" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M62 102H30V751H62" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M62 733H46V436H62" stroke="#56647a" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<path d="M62 405H46V121H62" stroke="#56647a" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#return)"/>
+<path d="M392 751H362V668H302" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+
+  <text x="808" y="58" font-size="19" font-weight="600" fill="#334868" text-anchor="middle">调用与反馈</text>
+<path d="M698 94H750" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="766" y="100" font-size="16" font-weight="400" fill="#465d7b" text-anchor="start">请求或调用</text>
+<path d="M698 132H750" stroke="#365abb" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="766" y="138" font-size="16" font-weight="400" fill="#465d7b" text-anchor="start">请求与响应</text>
+<path d="M698 170H750" stroke="#56647a" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#return)"/>
+  <text x="766" y="176" font-size="16" font-weight="400" fill="#465d7b" text-anchor="start">业务状态同步</text>
+  <path d="M30 322H68" stroke="#8496b7" stroke-width="1.2" stroke-dasharray="2 3"/>
+  <text x="76" y="328" font-size="16" font-weight="500" fill="#334868" text-anchor="start">人工办理走原业务入口</text>
+  <text x="182" y="446" font-size="16" font-weight="400" fill="#56647a" text-anchor="middle">按当前权限更新视图</text>
+</g></svg>
