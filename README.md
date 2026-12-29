@@ -1,43 +1,49 @@
 # DiOS · DiAgent · No.N1
 
-本项目支持个人通过通用 Agent 办理业务、企业在业务应用中集成智能助理，以及通过数字员工平台分派和管理工作。
-
-本仓库集中维护三个项目的产品设计、技术架构、工程建设、协作规范与分项验证记录。
+业务用户可以在原有应用中使用智能助理，也可以授权个人 Agent 直接办理业务。M1 以业务应用、DiOS 和 DiAgent 的协作为建设范围。
 
 ## 里程碑与当前进展
 
-截至 2026-12-29，M1 已完成部分功能验证，受管派发与个人直连写入尚未完成端到端联验。
-
 | 里程碑 | 主要目标 | 当前阶段 | 开发进度 | 接收进度 |
-|---|---|---|---|---|
-| [**M1**](product/README.md#m1) | 实现 [Agentic Native 应用改造](architecture/README.md#m1)，支持个人 Agent 直连与应用内助理代办 | [G2.2 开发与验证](project/README.md#m1) | **3/65** | **1/65** |
-| [**M2**](product/README.md#m2) | 实现工作分派、异步执行、跨轮协作、人工介入与成果验收 | G0 产品设计 | — | — |
-| [**M3**](product/README.md#m3) | 支持通过应用助理完成数字员工的工作分派、介入与验收 | G0 产品设计 | — | — |
+|---|---|---|---:|---:|
+| [M1](product/README.md#m1) | Agentic Native 应用改造，支持应用内助理与个人 Agent 直连 | [G2.2 · 待终审](#m1-建设全景) | **3/65** | **1/65** |
+| M2 | — | G0 · 产品设计中 | — | — |
+| M3 | — | G0 · 产品设计中 | — | — |
 
-两列进度均按 [GitHub Project](https://github.com/users/wwkdash01/projects/1) 中 DiOS 和 DiAgent 的计划增量总数统计。**开发进度**计入内部开发仓已合入的增量，**接收进度**计入上游仓库已合入的增量。G0、G1 阶段以「—」表示。
+截至 2026-12-29，G2.1 已完成内部交付。G2.2 已完成分项复验，候选变更尚未合入。受管派发、个人 Agent 直连写入与人工接管仍待端到端联验。
 
-## 系统目标架构与职责
+## 系统职责
 
-![系统总体架构](architecture/assets/overview.svg)
+| 系统 | 职责 |
+|---|---|
+| 业务应用 | 提供人工入口和 MCP 业务操作，管理本人权限、业务规则、事务与记录。 |
+| [DiOS](https://github.com/HQIT/DiOS) | 通过 Worker 承载 Task 与 Service，管理执行身份、运行资源、访问授权和结果交付。 |
+| [DiAgent](https://github.com/HQIT/DiAgent) | 适配智能体框架，处理模型调用、工具使用和执行事件。 |
+| [No.N1](https://github.com/HQIT/No.N1) | 管理数字员工、工作分派与成果。 |
 
-| 系统 | 定位 | 核心职责 |
-|---|---|---|
-| [DiOS](https://github.com/HQIT/DiOS) | 智能体运行平台 | 提供 Task 与 Service 执行入口，管理执行身份、运行资源、实例生命周期、访问授权与结果交付。 |
-| [DiAgent](https://github.com/HQIT/DiAgent) | 智能体执行框架适配与运行 | 适配 DeepAgents 与 Pydantic AI，负责上下文管理、模型调用、工具调用及执行追踪。 |
-| [No.N1](https://github.com/HQIT/No.N1) | 数字员工工作平台 | 管理数字员工、工作分派、执行轮次、人工介入与成果验收。 |
-| 业务应用 | 业务能力与人机协作载体 | 通过前端和 MCP 提供业务操作能力，管理业务权限、规则、事务与数据。 |
+## M1 建设全景
+
+![M1 业务应用、DiOS 与 DiAgent 的目标架构与建设进度](assets/M1.png)
+
+| 建设范围 | G2.2 候选内容 | 开发进度 | 接收进度 |
+|---|---|---:|---:|
+| 业务应用 | 本人身份、调岗撤权与本人创建记录 | — | — |
+| [DiOS](https://github.com/wwkdash01/DiOS/issues/1) | 调用登记与关闭、主体绑定与撤权、身份目录、本人委托和配置隔离 | 1/45 | 1/45 |
+| [DiAgent](https://github.com/wwkdash01/DiAgent/issues/1) | 模型响应分片校验、单答复与会话历史 | 2/20 | 0/20 |
+
+[GitHub Project](https://github.com/users/wwkdash01/projects/1) 按公开增量编号去重。开发进度统计开发仓已合入项，接收进度统计上游已合入项。业务应用不计入公开分母，已接收的[应用绑定 #105](https://github.com/HQIT/DiOS/pull/105)单列。
 
 ## 仓库内容
 
-| 目录 | 内容 |
+| 入口 | 内容 |
 |---|---|
-| [product/](product/README.md) | 产品愿景、里程碑规划、用户故事、业务流程。 |
-| [architecture/](architecture/README.md) | 总体架构、各系统内部架构、模块职责、接口契约与技术决策。 |
-| [project/](project/README.md) | 建设全景、工作包与依赖、开发波次、分项验证及上游接收进度。 |
-| [engineering/](engineering/README.md) | 研发工作流、协作机制、设计评审、开发交付、质量控制与版本管理。 |
+| [项目全景](#m1-建设全景) | 三方建设范围、当前波次与接收进度 |
+| [docs/](docs/README.md) | 开发者手册源文件与示例素材 |
+| [product/](product/README.md) | 产品目标、角色需求、用户故事与概要设计 |
+| [engineering/](engineering/README.md) | 工程工作流、开发规范与质量保障 |
 
 ## 快速开始
 
-- **上游作者**：[用户故事](product/README.md#用户故事) → [产品目标与里程碑](product/README.md) → [系统架构](architecture/README.md)
-- **外部接入开发者**：[开发者文档](docs/README.md)
-- **其他维护者**：[工程规范](engineering/README.md) → [建设全景](project/README.md#m1)
+- **上游作者**先看[用户故事](product/README.md#用户故事)，再看 [M1 概要设计](product/M1/design.md)。
+- **外部接入开发者**从[开发者手册](docs/README.md)开始。
+- **其他维护者**先看[工程规范](engineering/README.md)，再到 [GitHub Project](https://github.com/users/wwkdash01/projects/1) 查看任务与依赖。

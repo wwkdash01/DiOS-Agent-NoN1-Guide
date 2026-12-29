@@ -33,6 +33,5 @@ function walk(dir){
   }
 }
 add('README.md')
-add('CHANGELOG.md')
-for(const d of ['product','architecture','docs','engineering','project']) walk(d)
+for(const d of ['assets','product','docs','engineering']) walk(d)
 writeFileSync(out+'/chapters.json',JSON.stringify(chapters))
