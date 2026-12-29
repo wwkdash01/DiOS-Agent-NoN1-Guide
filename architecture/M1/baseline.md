@@ -7,4 +7,4 @@
 | DiAgent 框架运行 | 框架原生推理、工具调用与重试 | 声明镜像入口能力，分别适配 Task 与 Service，隔离会话历史 |
 | 应用页面与原生业务操作 | 当前用户权限、校验、事务、业务记录 | 在组件中反馈 Agent 操作，经 MCP 复用相同业务动作，支持用户接管 |
 
-以 [DiOS](https://github.com/HQIT/DiOS/tree/feat/lightweight-runtime-32) 和 [DiAgent](https://github.com/HQIT/DiAgent/tree/master) 的接收分支为对照。分支持续演进，[波次记录](../../project/M1/waves/README.md)保留各次验证范围。
+以 [DiOS](https://github.com/HQIT/DiOS/tree/feat/lightweight-runtime-32) 和 [DiAgent](https://github.com/HQIT/DiAgent/tree/master) 的接收分支为对照。

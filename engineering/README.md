@@ -1,7 +1,5 @@
 # 协同软件工程流程与交付标准
 
-[项目首页](../README.md) · [产品设计](../product/README.md) · [需求追溯](standards/traceability.md) · [贡献指南](contribution/pull-requests.md) · [文档维护](standards/documentation.md) · [版本范围](../CHANGELOG.md)
-
 本项目采用工程流程 v13。G0 确定产品目标，G1 确定技术契约，G2 分波交付，G3 对实际版本组合进行联合验收。以下要求适用于本项目的贡献者。上游仓库的接收条件以对应项目的规范和评审结论为准。
 
 ## 生命周期与质量门禁
@@ -65,7 +63,5 @@ Q1–Q6 是核查关键前提的六个时点，随所属阶段集中审阅。独
 
 | 模块 | 内容 | 适用版本 |
 | --- | --- | --- |
-| [需求追溯矩阵与应用绑定实例](standards/traceability.md) | 产品承诺、实现依据与验收条件 | M1 |
 | [分支、增量和 PR 编写规范](contribution/pull-requests.md) | 单项提审、合入和上游接收条件 | v13 |
 | [文档分工、变更控制与固定引用](standards/documentation.md) | 章节归属、修订责任及版本引用 | v13 |
-| [项目看板](https://github.com/users/wwkdash01/projects/1) · [DiOS](https://github.com/wwkdash01/DiOS/issues/1) · [DiAgent](https://github.com/wwkdash01/DiAgent/issues/1) | 公开任务及接收进度 | 当前公开记录 |

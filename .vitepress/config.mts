@@ -13,7 +13,7 @@ function section(text:string,dir:string,items:string[],collapsed=true){
 }
 const groups=[
  section('总览','',['index|文档首页','CHANGELOG|版本与兼容性'],false),
- section('产品设计','product/',['index|产品范围','M1/index','M1/roles','M1/user-stories/index|用户故事','M1/user-stories/requirements|需求与改造范围','M2/index','M3/index'],false),
+ section('产品设计','product/',['index|产品愿景与里程碑','M1/index','M1/roles','M1/user-stories/index|用户故事','M1/user-stories/requirements|角色需求','M2/index','M3/index'],false),
  section('M1 用户故事','product/M1/user-stories/',Array.from({length:8},(_,i)=>'US-0'+(i+1))),
  section('系统架构','architecture/',['index|总体架构','non1','M1/index','M1/baseline','M1/technology','M1/systems/index','M1/systems/dios','M1/systems/diagent','M1/systems/application','M1/interactions/index','M1/interactions/managed-service','M1/interactions/direct-access','M1/contracts/index','M1/adr/index']),
  section('开发者手册','docs/',['index|接入方式','agentic-native/index','dios/index','diagent/index','non1/index','examples/index'],false),
@@ -21,8 +21,8 @@ const groups=[
  section('服务配置与调用','docs/',['dios/connect','dios/operate','dios/launch','dios/directory','dios/admission','diagent/text']),
  section('装箱案例','docs/examples/',['materials','planning','updates','material','page']),
  section('工程规范','engineering/',['index|工程流程概述','workflow/g0-product','workflow/g1-design','workflow/g2-planning','workflow/g2-delivery','workflow/acceptance','workflow/g3-release']),
- section('质量与变更控制','engineering/',['standards/quality-gates','standards/documentation','standards/traceability','review/independent-review','review/defect-escape','contribution/pull-requests','contribution/upstream-feedback']),
- section('工程建设','project/',['index','M1/index','M1/roadmap','M1/dependencies','M1/work-packages/index','M1/work-packages/dios','M1/work-packages/diagent']),
+ section('质量与变更控制','engineering/',['standards/quality-gates','standards/documentation','review/independent-review','review/defect-escape','contribution/pull-requests','contribution/upstream-feedback']),
+ section('工程建设','project/',['index','M1/index','M1/roadmap','M1/dependencies','M1/traceability','M1/work-packages/index','M1/work-packages/dios','M1/work-packages/diagent']),
  section('联合验收','acceptance/',['index']),
  section('波次与验证','project/M1/waves/',['index|波次索引','G2.1/index','G2.1/business','G2.1/platform','G2.2/index','G2.2/business','G2.2/platform','G2.2/agent','G2.2/changes'])
 ]

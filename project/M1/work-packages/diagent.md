@@ -1,8 +1,6 @@
 # DiAgent 工作包与任务
 
-[框架装配、入口与响应契约](https://github.com/wwkdash01/DiAgent/issues/2) · [受管启动、资源访问与停止确认](https://github.com/wwkdash01/DiAgent/issues/3)
-
-[公开计划](https://github.com/wwkdash01/DiAgent/issues/1) · [增量前置与联验](../dependencies.md) · [合入与接收明细](../README.md)
+按 [DiAgent 分支计划](https://github.com/wwkdash01/DiAgent/issues/1)列出各项任务的全部关联。同一增量可能参与多个任务，建设全景按主要归属只统计一次。
 
 | 任务 | G2.1 已合入 | G2.2 候选 | 后续增量 |
 |---|---|---|---|

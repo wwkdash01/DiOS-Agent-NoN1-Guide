@@ -1,8 +1,12 @@
-# M1 建设全景
+# M1
+
+## 建设全景
 
 截至 2026-12-29，配置冻结、入口声明和手动会话隔离已在开发仓合入。受管请求从实际派发到业务提交的完整路径尚待联验。
 
-![M1 目标架构与各系统的开发、接收进度](assets/progress.svg)
+![M1 目标架构与各系统的开发、接收进度](assets/progress.png)
+
+D1 的四项增量分属两波。D1a 与 DL1 已在开发仓合入，DD1 与 D1b 正在开发。图中任务旁的分数按主要增量计算，完整分母见下方建设档案。
 
 | 建设范围 | 开发进度 | 接收进度 | G2.2 在建内容 |
 |---|---|---|---|
@@ -32,6 +36,12 @@
 
 [首波](waves/G2.1/README.md)确定服务修订、可用入口与历史归属。[第二波](waves/G2.2/README.md)核验同笔请求、本人权限与答复。第三波计划补齐镜像选择、资源选择、凭据和框架装配，为后续受管执行准备条件。
 
-[十波建设路线](roadmap.md) · [工作包和任务](work-packages/README.md) · [前置与跨仓联验](dependencies.md) · [GitHub Project](https://github.com/users/wwkdash01/projects/1)
 
-[用户故事](../../product/M1/user-stories/README.md) → [目标架构](../../architecture/M1/README.md) → [联合验收](../../acceptance/README.md)
+## 建设档案
+
+| 要查的问题 | 记录 |
+|---|---|
+| 后续各波建设什么，前置有哪些？ | [十波建设路线](roadmap.md)和[增量依赖表](dependencies.md) |
+| 图上的模块对应哪些任务？ | [模块与增量归属](work-packages/README.md#图中模块与增量归属)列出各模块开发、接收进度及原始 Issue |
+| 用户故事由哪些模块实现？ | [需求与工程责任矩阵](traceability.md)按 US 编号关联任务与判断依据 |
+| 实际验证到了哪一步？ | [波次记录](waves/README.md)按环境和场景区分已验证能力与限制 |

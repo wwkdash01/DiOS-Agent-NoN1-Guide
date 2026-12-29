@@ -1,7 +1,5 @@
 # No.N1 工作与成果管理
 
-[系统架构](README.md) · [数字员工与工作交付](../product/M2/README.md) · [应用助理代办](../product/M3/README.md)
-
 No.N1 按工作目标管理承办人、执行轮次、人工介入和成果版本。受管执行交由 DiOS Task，实际业务操作仍在业务应用内完成。本节依据 [No.N1 工作分派设计](https://github.com/HQIT/No.N1/blob/e563f81410c3c3652871c5f365dd8a82dea827f3/docs/design/work-api-14.md)说明协作边界。
 
 ## 工作与执行的对应关系

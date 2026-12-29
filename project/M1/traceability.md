@@ -1,7 +1,5 @@
 # M1 需求、工程责任与验证矩阵
 
-[项目首页](../../README.md) · [工程实践](../README.md) · [需求索引](../../product/M1/user-stories/requirements.md) · [项目看板](https://github.com/users/wwkdash01/projects/1)
-
 M1 需求追溯矩阵（RTM）适用于设计、贡献及验收人员。各项产品目标通过稳定编号关联工程责任和验收条件。交付状态以实际接收记录及对应版本的验证结果为准。
 
 **需求范围**　[角色需求索引](../../product/M1/user-stories/requirements.md)保留四类角色的 22 项需求。US 编号表示产品故事。开发者需求还涉及应用改造与接入指南，不能只根据八个故事判断覆盖。
@@ -65,14 +63,8 @@ M1 需求追溯矩阵（RTM）适用于设计、贡献及验收人员。各项�
 
 **结果待核与幂等性。** 在[异常恢复](../../product/M1/user-stories/US-07.md)中区分“确定没有发出”和“可能已经发出”。模拟回执丢失后，检查客户端是否先查原操作，业务后端是否只记录同一笔获准变更。再换一个独立的新请求，确认文字相似不会误拦合法操作。
 
-[O1 调用登记](https://github.com/wwkdash01/DiOS/issues/4)可以约束同一调用的运行记录数量。即使只有一个 Run，也要核对实际业务写入次数。[查看漏检分析示例](../review/defect-escape.md)
+[O1 调用登记](https://github.com/wwkdash01/DiOS/issues/4)可以约束同一调用的运行记录数量。即使只有一个 Run，也要核对实际业务写入次数。[查看漏检分析示例](../../engineering/review/defect-escape.md)
 
 ## US-08
 
 **按权限定位请求。** 从[目标智能体的调用记录](../../product/M1/user-stories/US-08.md)核对请求标识、鉴权、转发、模型和工具耗时。请求没有转发时不得虚构后续耗时。换用无权查看的身份复核访问边界。业务结果由业务应用核实。
-
-## 维护这张矩阵
-
-新增或修订 PR 时，从受影响的故事反查共享依赖，再从实际差异回查所有调用方。共享实例、资源隔离、凭据和恢复路径即使没有独立页面，也要纳入[四层验证](../review/independent-review.md)。在对应 Issue 和 PR 记录具体版本、回归证据和缺口，避免把实时状态复制到多份文档。
-
-[固定版本引用规则](documentation.md#在-pr-中引用固定版本) · [PR 编写与合入](../contribution/pull-requests.md)

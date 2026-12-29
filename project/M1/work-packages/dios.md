@@ -1,8 +1,6 @@
 # DiOS 工作包与任务
 
-[Worker 受管执行](https://github.com/wwkdash01/DiOS/issues/2) · [应用接入、授权与交付](https://github.com/wwkdash01/DiOS/issues/3)
-
-[公开计划](https://github.com/wwkdash01/DiOS/issues/1) · [增量前置与联验](../dependencies.md) · [合入与接收明细](../README.md)
+按 [DiOS 分支计划](https://github.com/wwkdash01/DiOS/issues/1)列出各项任务的全部关联。同一增量可能参与多个任务，建设全景按主要归属只统计一次。
 
 | 任务 | G2.1 已合入 | G2.2 候选 | 后续增量 |
 |---|---|---|---|

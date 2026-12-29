@@ -14,7 +14,7 @@ O1b-2 依赖 O1b-1。开发仓可以在前项内部合入后继续推进。向�
 
 ## DiOS
 
-[任务对应表](work-packages/dios.md) · [分支计划](https://github.com/wwkdash01/DiOS/issues/1)
+[原始分支计划](https://github.com/wwkdash01/DiOS/issues/1)记录各项调整和提审安排。
 
 | 增量 | 建设内容 | 同仓前置 | 跨仓联验 | 开发波 | 外提窗口 |
 |---|---|---|---|---|---|
@@ -66,7 +66,7 @@ O1b-2 依赖 O1b-1。开发仓可以在前项内部合入后继续推进。向�
 
 ## DiAgent
 
-[任务对应表](work-packages/diagent.md) · [分支计划](https://github.com/wwkdash01/DiAgent/issues/1)
+[原始分支计划](https://github.com/wwkdash01/DiAgent/issues/1)记录各项调整和提审安排。
 
 | 增量 | 建设内容 | 同仓前置 | 跨仓联验 | 开发波 | 外提窗口 |
 |---|---|---|---|---|---|
