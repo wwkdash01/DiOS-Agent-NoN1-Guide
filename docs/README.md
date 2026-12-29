@@ -1,6 +1,10 @@
-# DiOS 开发者手册
+# DiOS 产品与开发指南
 
-外部应用接入与 Agentic Native 改造指南
+智能体服务管理、外部应用接入与 Agentic Native 改造
+
+## [产品指南](product/README.md)
+
+[产品概述](product/README.md) · [智能体创建与运行管理](product/agents.md) · [应用接入凭据管理](product/credentials.md) · [调用记录与执行追踪](product/tracing.md)
 
 ## [外部接口参考](dios/README.md)
 

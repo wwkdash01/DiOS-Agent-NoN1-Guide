@@ -36,4 +36,4 @@ DiOS Worker 承载 Service 执行，按轮次检查授权、维护运行状态�
 
 [个人清单参考仓库](https://github.com/wwkdash01/agentic-native-example)使用 React、FastAPI、MCP stdio 和 SQLite。人工入口与 MCP 工具共用同一组业务函数。示例覆盖单条记录的查询、预览、接管、创建与结果查证。
 
-示例使用合成身份和固定输入，无需模型服务。运行步骤见[启动与复现](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/README.md#启动)。示例不包含 DiOS 受管执行、企业身份提供方或生产环境的多页提交调度。第三章的 GDW 录屏用于展示交互设计。
+示例使用合成身份和固定输入，无需模型服务。运行步骤见[启动与复现](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/README.md#启动)。示例不包含 DiOS 受管执行、企业身份提供方或生产环境的多页提交调度。第四章的 GDW 录屏用于展示交互设计。

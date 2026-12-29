@@ -38,12 +38,12 @@
 | 入口 | 内容 |
 |---|---|
 | [项目全景](#m1-建设全景) | 三方建设范围、当前波次与接收进度 |
-| [docs/](docs/README.md) | 开发者手册源文件与示例素材 |
+| [docs/](docs/README.md) | 《DiOS 产品与开发指南》源文件、截图与演示视频 |
 | [product/](product/README.md) | 产品目标、角色需求、用户故事与业务流程 |
 | [engineering/](engineering/README.md) | 工程工作流、开发规范与质量保障 |
 
 ## 快速开始
 
 - **上游作者**　[用户故事](product/README.md#用户故事) · [角色与需求](product/M1/requirements.md)
-- **外部接入开发者**　[开发者手册](docs/README.md)
+- **外部接入开发者**　[DiOS 产品与开发指南](https://wwkdash01.github.io/DiOS-Agent-NoN1-Guide/)
 - **其他维护者**　[工程规范](engineering/README.md) · [任务与依赖](https://github.com/users/wwkdash01/projects/1)
