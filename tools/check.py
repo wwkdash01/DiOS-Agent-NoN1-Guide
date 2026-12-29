@@ -11,7 +11,8 @@ class Links(HTMLParser):
  def handle_starttag(self,t,attrs):
   d=dict(attrs)
   if 'id' in d:self.ids.add(d['id'])
-  if t in ['img','a','script','link']:
+  if t=='video' and d.get('poster'):self.refs.append(d['poster'])
+  if t in ['img','a','script','link','video','source']:
    ref=d.get('href') or d.get('src')
    if ref:self.refs.append(ref)
 root=Path('.vitepress/dist')

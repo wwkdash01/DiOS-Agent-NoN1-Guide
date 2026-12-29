@@ -1,9 +1,15 @@
 import DefaultTheme from 'vitepress/theme'
 import {onMounted,onUnmounted} from 'vue'
+import Cover from './Cover.vue'
+import DemoGallery from './DemoGallery.vue'
 import './style.css'
 
 export default {
   extends: DefaultTheme,
+  enhanceApp({app}) {
+    app.component('Cover', Cover)
+    app.component('DemoGallery', DemoGallery)
+  },
   setup() {
     function zoom(event:MouseEvent) {
       const img=event.target
