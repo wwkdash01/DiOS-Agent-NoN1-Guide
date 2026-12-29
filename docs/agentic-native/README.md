@@ -6,7 +6,7 @@ Agentic Native 应用将 Agent 作为业务参与者。对同一用户、同一�
 
 ![应用架构。业务页面和个人 Agent 分别通过原业务入口和应用 MCP 办理业务。受管助理由应用 Runtime 委托 DiOS Service 执行。](architecture.svg)
 
-**图 3-1　应用、受管服务与个人 Agent 的调用关系。** 图中展示 M1 目标架构，不代表全部能力已上线。受管路径适用于接入 DiOS Service 的应用。应用可独立开放 MCP 能力，个人 Agent 直连不依赖 DiOS。
+**图 3-1　应用、受管服务与个人 Agent 的参考架构。** 受管路径适用于接入 DiOS Service 的应用。应用可独立开放 MCP 能力，个人 Agent 直连不依赖 DiOS。
 
 | 入口 | 请求路径 | 授权与交付 |
 |---|---|---|
@@ -36,4 +36,4 @@ DiOS Worker 承载 Service 执行，按轮次检查授权、维护运行状态�
 
 [个人清单参考仓库](https://github.com/wwkdash01/agentic-native-example)使用 React、FastAPI、MCP stdio 和 SQLite。人工入口与 MCP 工具共用同一组业务函数。示例覆盖单条记录的查询、预览、接管、创建与结果查证。
 
-示例使用合成身份和固定输入，无需模型服务。运行步骤见[启动与复现](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/README.md#启动)。示例不包含 DiOS 受管执行、企业身份提供方或生产环境的多页提交调度。第四章的 GDW 录屏用于展示交互设计。
+示例使用合成身份和固定输入，无需模型服务。运行步骤见[启动与复现](https://github.com/wwkdash01/agentic-native-example/blob/d828e76c2fdad1e29f0f6376f95a4fefe52056d4/README.md#启动)。示例不包含 DiOS 受管执行、企业身份提供方或生产环境的多页提交调度。

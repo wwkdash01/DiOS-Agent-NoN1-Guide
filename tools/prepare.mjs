@@ -43,7 +43,7 @@ function render({path,fragment,id},number) {
   let text = source(path)
   if(path==='examples/README.md'){
     const [intro,...blocks] = text.split(/^## /m)
-    if(!fragment) return intro.replace(/^# (.+)$/m,'**$1**').trim()
+    if(!fragment) return intro.replace(/^# .+$/m,'').trim()
     const block=blocks.find(s=>slug(s.split('\n')[0])===fragment)
     if(!block) throw Error('Missing video chapter: '+id)
     text='# '+block.replace(/^US-\d{2} /,'').replace(/^### /gm,'## ')
