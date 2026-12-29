@@ -1,6 +1,6 @@
 # 区分现有主体与新登记的专用身份
 
-[开发者手册](../README.md) · [适用版本](../../CHANGELOG.md)
+[开发者手册](../README.md) · 适用版本（待补链接）
 
 > **部署维护 · 新登记行保持禁用**
 
@@ -55,4 +55,4 @@ python -m app.runtime.cli identity-register --file "$PRIVATE_REQUEST"
 
 [运行登记与关闭](admission.md)
 
-本批验证　[OI1a](../../evidence/M1/G2.2/platform.md#oi1a专用身份与普通任务共用目录) · [OI1b](../../evidence/M1/G2.2/platform.md#oi1b首次登记与维护重试)
+本批验证　OI1a（待补链接） · OI1b（待补链接）

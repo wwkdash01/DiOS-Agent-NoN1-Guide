@@ -1,6 +1,6 @@
 # 启动并调用独立文本服务
 
-[开发者手册](../README.md) · [适用版本](../../CHANGELOG.md)
+[开发者手册](../README.md) · 适用版本（待补链接）
 
 > **独立部署 · 适用于已配置模型的 DeepAgents 手动实例**
 
@@ -45,7 +45,7 @@
 
 ## 在隔离环境启动
 
-以下命令用于已配备 G2.2 受验候选及匹配依赖的 DiAgent 环境。受验版本见[验证记录](../../evidence/M1/G2.2/agent.md)，上游默认分支不保证提供相同入口。操作目录为 DiAgent 应用根目录。将上面的声明保存为 `deployment.json`。准备仅供本实例使用的模型配置文件 `models.yaml`，采用所在版本的模型配置格式。确认其中的模型标识、供应方、模型地址和访问凭据由部署方配置。下文使用 `example-model` 作为调用标识。凭据不要写入仓库。
+以下命令用于已配备 G2.2 受验候选及匹配依赖的 DiAgent 环境。受验版本见验证记录（待补链接），上游默认分支不保证提供相同入口。操作目录为 DiAgent 应用根目录。将上面的声明保存为 `deployment.json`。准备仅供本实例使用的模型配置文件 `models.yaml`，采用所在版本的模型配置格式。确认其中的模型标识、供应方、模型地址和访问凭据由部署方配置。下文使用 `example-model` 作为调用标识。凭据不要写入仓库。
 
 ```sh
 export DIAGENT_DEPLOYMENT="$(cat deployment.json)"
@@ -100,4 +100,4 @@ curl -fsS -N -H 'Content-Type: application/json' \
 
 [常驻模型配置](../dios/launch.md)
 
-本批验证　[DD1](../../evidence/M1/G2.2/agent.md#dd1交错分片与工具调用校验) · [D1b](../../evidence/M1/G2.2/agent.md#d1b中断答复与续问历史)
+本批验证　DD1（待补链接） · D1b（待补链接）
