@@ -14,7 +14,7 @@
 | [DiAgent](https://github.com/HQIT/DiAgent) | 适配智能体框架，执行任务或处理会话请求，接入模型和工具。 |
 | [No.N1](https://github.com/HQIT/No.N1) | 组织数字员工、工作分派、轮次、人工介入及成果验收。 |
 
-交互式请求由应用后端调用 DiOS Service。异步工作由 No.N1 组织，通过 DiOS Task 执行。业务应用负责最终权限校验、事务及业务记录。图示为目标架构，各接口的适用范围见版本说明。
+交互式请求由应用后端调用 DiOS Service。异步工作由 No.N1 组织，通过 DiOS Task 执行。业务应用负责最终权限校验、事务及业务记录。图中包含多个里程碑的目标。M1 聚焦应用内助理与个人直连，数字员工派工另见 [M2](product/M2/README.md)。各项能力的验证范围见[版本说明](CHANGELOG.md)。
 
 ## 文档目录
 
@@ -28,13 +28,13 @@
 
 ## 阅读路径
 
-### 上游维护者
+### 了解产品与架构
 
 1. [产品目标与里程碑](product/README.md)及[需求追溯](product/M1/user-stories/requirements.md)
 2. [系统架构与接口边界](architecture/README.md)
 3. [工程标准](engineering/README.md)及[分项验证证据](evidence/README.md)
 
-### 外部开发者
+### 开发与接入
 
 | 接入场景 | 参考文档 |
 | --- | --- |

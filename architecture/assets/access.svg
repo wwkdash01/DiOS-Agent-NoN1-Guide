@@ -1,47 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="437" viewBox="0 0 960 437" role="img" aria-labelledby="title desc">
-<title id="title">M1 业务访问与授权边界</title>
-<desc id="desc">人工操作、个人通用 Agent 和应用后端从不同入口发起请求。获准的工具操作通过应用 MCP 接口访问同一业务后端。</desc>
-<defs>
-  <marker id="flow" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#0969DA"/></marker>
-</defs>
-<rect width="960" height="437" rx="8" fill="#fff"/>
-<g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft Yahei', sans-serif">
-<rect x="14" y="19" width="196" height="92" rx="7" fill="#F6F8FA" stroke="#B6C7D5" stroke-width="1.5"/>
-<text x="112" y="60" fill="#182E43" font-weight="650" text-anchor="middle" font-size="20">业务用户</text>
-<text x="112" y="89" fill="#44596B" font-weight="500" text-anchor="middle" font-size="17">人工操作</text>
-<rect x="14" y="153" width="196" height="92" rx="7" fill="#F6F8FA" stroke="#B6C7D5" stroke-width="1.5"/>
-<text x="112" y="194" fill="#182E43" font-weight="650" text-anchor="middle" font-size="20">个人通用 Agent</text>
-<text x="112" y="223" fill="#44596B" font-weight="500" text-anchor="middle" font-size="17">本人授权直连</text>
-<rect x="14" y="301" width="196" height="92" rx="7" fill="#F6F8FA" stroke="#B6C7D5" stroke-width="1.5"/>
-<text x="112" y="342" fill="#182E43" font-weight="650" text-anchor="middle" font-size="20">应用后端</text>
-<text x="112" y="371" fill="#44596B" font-weight="500" text-anchor="middle" font-size="17">按轮发起委托</text>
-<rect x="281" y="30" width="196" height="70" rx="7" fill="#fff" stroke="#B6C7D5" stroke-width="1.5"/>
-<text x="379" y="72" fill="#182E43" font-weight="600" text-anchor="middle" font-size="20">应用业务接口</text>
-<path d="M210 65H279" fill="none" stroke="#0969DA" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
-<path d="M477 65H708" fill="none" stroke="#0969DA" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
-<rect x="410" y="146" width="231" height="106" rx="7" fill="#EDF5FF" stroke="#96BCE9" stroke-width="1.5"/>
-<text x="525" y="185" fill="#0753A4" font-weight="650" text-anchor="middle" font-size="20">应用 MCP 接口</text>
-<text x="525" y="222" fill="#44596B" font-weight="500" text-anchor="middle" font-size="18">按权限调用业务能力</text>
-<path d="M210 199H408" fill="none" stroke="#0969DA" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
-<text x="310" y="182" fill="#0753A4" font-weight="500" text-anchor="middle" font-size="17">企业认证</text>
-<rect x="281" y="288" width="360" height="118" rx="7" fill="#F6F8FA" stroke="#B6C7D5" stroke-width="1.5"/>
-<text x="303" y="323" fill="#0753A4" font-weight="650" text-anchor="start" font-size="20">DiOS Service</text>
-<text x="619" y="323" fill="#44596B" font-weight="500" text-anchor="end" font-size="17">逐轮核权</text>
-<path d="M303 344H619" fill="none" stroke="#B6C7D5" stroke-width="1.3"/>
-<text x="303" y="380" fill="#0753A4" font-weight="650" text-anchor="start" font-size="20">DiAgent</text>
-<text x="619" y="380" fill="#44596B" font-weight="500" text-anchor="end" font-size="17">规划与调用</text>
-<path d="M210 347H279" fill="none" stroke="#0969DA" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
-<path d="M610 288V254" fill="none" stroke="#0969DA" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
-<text x="594" y="276" fill="#0753A4" font-weight="600" text-anchor="end" font-size="17">E2AG</text>
-<rect x="710" y="15" width="236" height="391" rx="7" fill="#F6F8FA" stroke="#B6C7D5" stroke-width="1.5"/>
-<text x="828" y="65" fill="#182E43" font-weight="700" text-anchor="middle" font-size="22">统一业务后端</text>
-<path d="M729 93H927" fill="none" stroke="#B6C7D5" stroke-width="1.3"/>
-<text x="828" y="135" fill="#44596B" font-weight="500" text-anchor="middle" font-size="18">本人权限与组织范围</text>
-<text x="828" y="177" fill="#44596B" font-weight="500" text-anchor="middle" font-size="18">原生规则与强制审批</text>
-<text x="828" y="219" fill="#44596B" font-weight="500" text-anchor="middle" font-size="18">同笔防重与事务提交</text>
-<path d="M641 199H708" fill="none" stroke="#0969DA" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
-<path d="M828 243V284" fill="none" stroke="#0969DA" stroke-width="2" stroke-linejoin="round" marker-end="url(#flow)"/>
-<rect x="729" y="286" width="198" height="96" rx="7" fill="#fff" stroke="#B6C7D5" stroke-width="1.5"/>
-<text x="828" y="326" fill="#182E43" font-weight="650" text-anchor="middle" font-size="20">业务记录</text>
-<text x="828" y="359" fill="#44596B" font-weight="500" text-anchor="middle" font-size="17">归属 · 次数 · 结果</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="454" viewBox="0 0 930 454" role="img" aria-labelledby="t">
+<title id="t">M1 目标架构中的人工办理、个人直连和受管调用</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#46647b" d="M0 0L8 4L0 8Z"/></marker></defs>
+<rect width="930" height="454" fill="#fff"/>
+<g font-family="system-ui,PingFang SC,sans-serif" text-anchor="middle" fill="#15364a" font-size="17">
+<rect x="10" y="10" width="260" height="310" rx="12" fill="#eaf6f1"/><text x="140" y="43" font-weight="bold">业务应用</text>
+<rect x="335" y="10" width="260" height="258" rx="12" fill="#ebf3ff"/><text x="465" y="43" font-weight="bold">DiOS</text>
+<rect x="660" y="10" width="260" height="258" rx="12" fill="#f2effb"/><text x="790" y="43" font-weight="bold">DiAgent</text>
+<rect x="28" y="64" width="224" height="40" rx="6" fill="white" stroke="#89a3b6"/><text x="140" y="90">应用 Runtime</text>
+<rect x="353" y="64" width="224" height="40" rx="6" fill="white" stroke="#89a3b6"/><text x="465" y="90">应用接入与 Service 执行</text>
+<rect x="678" y="64" width="224" height="40" rx="6" fill="white" stroke="#89a3b6"/><text x="790" y="90">Service Adapter</text>
+<rect x="678" y="131" width="224" height="40" rx="6" fill="white" stroke="#89a3b6"/><text x="790" y="157">框架执行与追踪</text>
+<rect x="678" y="205" width="224" height="40" rx="6" fill="white" stroke="#89a3b6"/><text x="790" y="231">当轮资源访问</text>
+<rect x="353" y="205" width="224" height="40" rx="6" fill="white" stroke="#89a3b6"/><text x="465" y="231">E2AG 工具授权与回调</text>
+<rect x="28" y="205" width="224" height="40" rx="6" fill="white" stroke="#89a3b6"/><text x="140" y="231">应用 MCP</text>
+<rect x="28" y="131" width="224" height="40" rx="6" fill="white" stroke="#89a3b6"/><text x="140" y="157">业务页面</text>
+<rect x="28" y="273" width="224" height="40" rx="6" fill="white" stroke="#89a3b6"/><text x="140" y="299">业务与权限</text>
+<rect x="353" y="339" width="224" height="40" rx="6" fill="white" stroke="#89a3b6"/><text x="465" y="365">个人 Agent</text>
+<rect x="678" y="339" width="224" height="40" rx="6" fill="white" stroke="#89a3b6"/><text x="790" y="365">模型通道（DiOS）</text>
+<rect x="678" y="404" width="224" height="40" rx="6" fill="white" stroke="#89a3b6"/><text x="790" y="430">外部模型服务</text>
+<path d="M140 131V105" fill="none" stroke="#46647b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M252 84H352" fill="none" stroke="#46647b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M577 84H677" fill="none" stroke="#46647b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M790 104V130" fill="none" stroke="#46647b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M790 171V204" fill="none" stroke="#46647b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M678 225H578" fill="none" stroke="#46647b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M353 225H253" fill="none" stroke="#46647b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M140 245V272" fill="none" stroke="#46647b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M252 151H295V217Q309 225 295 233V293H253" fill="none" stroke="#46647b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M353 359H16V225H27" fill="none" stroke="#46647b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M790 245V338" fill="none" stroke="#46647b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M790 379V403" fill="none" stroke="#46647b" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="335" y="299" font-size="14">手工办理</text><text x="166" y="350" font-size="14">本人授权直连</text></g></svg>
