@@ -1,45 +1,41 @@
-# DiOS · DiAgent · No.N1 技术文档
+# DiOS · DiAgent · No.N1
 
-本仓库维护三个项目的产品设计、系统架构、应用接入指南、工程规范及验证证据。
+本项目支持个人通过通用 Agent 办理业务、企业在业务应用中集成智能助理，以及通过数字员工平台分派和管理工作。
 
-[在线文档](https://wwkdash01.github.io/DiOS-Agent-NoN1-Guide/) · [版本与兼容性](CHANGELOG.md) · [项目进度](https://github.com/users/wwkdash01/projects/1)
+本仓库集中维护三个项目的产品设计、技术架构、工程规范与验收记录。
 
-## 系统职责
+## 里程碑与当前进展
 
-![交互式服务与异步工作的调用关系](architecture/assets/overview.svg)
+| 里程碑 | 主要目标 | 当前阶段 | 开发进度 | 接收进度 |
+|---|---|---|---|---|
+| **M1 · 应用助理** | 实现 Agentic Native 业务应用改造，支持个人 Agent 直连与应用内助理代办 | G2.2 开发与验证 | **3/65** | **1/65** |
+| **M2 · 数字员工平台** | 实现工作分派、异步执行、跨轮协作、人工介入与成果验收 | G0 产品设计 | — | — |
+| **M3 · No.N1 Agentic Native 改造** | 支持通过应用助理完成数字员工的工作分派、介入与验收 | G0 产品设计 | — | — |
 
-| 项目 | 职责 |
-| --- | --- |
-| [DiOS](https://github.com/HQIT/DiOS) | 管理 Task 和 Service 两类入口的执行身份、运行资源、授权与结果交付。 |
-| [DiAgent](https://github.com/HQIT/DiAgent) | 适配智能体框架，执行任务或处理会话请求，接入模型和工具。 |
-| [No.N1](https://github.com/HQIT/No.N1) | 组织数字员工、工作分派、轮次、人工介入及成果验收。 |
+两列进度均按 [GitHub Project](https://github.com/users/wwkdash01/projects/1) 中 DiOS 和 DiAgent 的计划增量总数统计。**开发进度**计入内部开发仓已合入的增量，**接收进度**计入上游仓库已合入的增量。G0、G1 阶段以「—」表示。
 
-交互式请求由应用后端调用 DiOS Service。异步工作由 No.N1 组织，通过 DiOS Task 执行。业务应用负责最终权限校验、事务及业务记录。图中包含多个里程碑的目标。M1 聚焦应用内助理与个人直连，数字员工派工另见 [M2](product/M2/README.md)。各项能力的验证范围见[版本说明](CHANGELOG.md)。
+## 系统架构与职责
 
-## 文档目录
+![系统总体架构](architecture/assets/overview.svg)
+
+| 系统 | 定位 | 核心职责 |
+|---|---|---|
+| [DiOS](https://github.com/HQIT/DiOS) | 智能体运行平台 | 提供 Task 与 Service 执行入口，管理执行身份、运行资源、实例生命周期、访问授权与结果交付。 |
+| [DiAgent](https://github.com/HQIT/DiAgent) | 智能体执行框架适配与运行 | 适配 DeepAgents 与 Pydantic AI，负责上下文管理、模型调用、工具调用及执行追踪。 |
+| [No.N1](https://github.com/HQIT/No.N1) | 数字员工工作平台 | 管理数字员工、工作分派、执行轮次、人工介入与成果验收。 |
+| 业务应用 | 业务能力与人机协作载体 | 通过前端和 MCP 提供业务操作能力，管理业务权限、规则、事务与数据。 |
+
+## 仓库内容
 
 | 目录 | 内容 |
-| --- | --- |
-| [product/](product/README.md) | 产品目标、里程碑范围、角色、用户故事及业务流程 |
-| [architecture/](architecture/README.md) | 系统边界、模块职责、跨系统调用与数据归属 |
-| [developer/](developer/README.md) | 应用改造、服务接入、运行配置与示例 |
-| [engineering/](engineering/README.md) | 开发流程、质量门禁、变更管理与验证方法 |
-| [evidence/](evidence/README.md) | 按里程碑和波次归档的验证条件、操作记录、结果与限制 |
+|---|---|
+| [product/](product/README.md) | 产品愿景、里程碑规划、用户故事、业务流程。 |
+| [architecture/](architecture/README.md) | 总体架构、各系统内部架构、模块职责、接口契约与技术决策。 |
+| [engineering/](engineering/README.md) | 研发工作流、协作机制、设计评审、开发交付、质量控制与版本管理。 |
+| [evidence/](evidence/README.md) | 各里程碑的验收条件、测试环境、验证过程、实际结果及已知限制。 |
 
-## 阅读路径
+## 快速开始
 
-### 了解产品与架构
-
-1. [产品目标与里程碑](product/README.md)及[需求追溯](product/M1/user-stories/requirements.md)
-2. [系统架构与接口边界](architecture/README.md)
-3. [工程标准](engineering/README.md)及[分项验证证据](evidence/README.md)
-
-### 开发与接入
-
-| 接入场景 | 参考文档 |
-| --- | --- |
-| 业务应用向 Agent 提供操作能力 | [应用设计与改造](developer/agentic-native/README.md) |
-| 在应用中接入受管助手 | [DiOS 服务接入](developer/dios/README.md) |
-| 验证已配置的独立文本服务 | [DiAgent 文本服务](developer/diagent/text.md) |
-| 对接数字员工 | [No.N1 工作模型与接口范围](developer/non1/README.md) |
-| 核对业务操作与数据归属 | [装箱业务示例](developer/examples/README.md) |
+- **上游作者**：[用户故事](product/M1/user-stories/README.md) → [产品目标与里程碑](product/README.md) → [系统架构](architecture/README.md)
+- **外部接入开发者**：[开发者文档](developer/README.md)
+- **其他维护者**：[工程规范](engineering/README.md) → [验收记录](evidence/README.md)
