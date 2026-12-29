@@ -1,60 +1,77 @@
-import {existsSync, readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, copyFileSync} from 'node:fs'
-import {join, dirname} from 'node:path'
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, copyFileSync } from 'node:fs'
+import { dirname, join, posix } from 'node:path'
+import { slug } from 'github-slugger'
 
-// Pages publishes the developer handbook only. README files stay readable on GitHub.
+// GitHub uses individual Markdown files. Pages reads the same chapters as one book.
 const out = '.site'
-rmSync(out, {force:true, recursive:true})
-const chapters = {}
-
-function homepage(markdown) {
-  const cards = [...markdown.matchAll(/^## \[(.+?)\]\(([^)]+)index\.md\)\n\n(.+)$/gm)]
-  if (cards.length !== 3) throw new Error('Expected three handbook sections')
-  const intro = markdown.split('\n## ')[0]
-  return [
-    '---','layout: page','---','<main class="handbook home-grid">','',intro,
-    '<div class="chapters">',
-    ...cards.map(([,title,path,description],i) =>
-      `<a class="chapter" href="./${path}"><Cover :index="${i}" /><strong>${title}</strong><span>${description}</span></a>`),
-    '</div>','</main>'
-  ].join('\n')
-}
-
-function gallery(markdown) {
-  const clips = [...markdown.matchAll(/^## (.+)\n\n\[!\[(.+?)\]\((\d+)\.jpg\)\]\(\3\.mp4\)\n\n(.+)$/gm)]
-    .map(([,title,alt,id,caption]) => ({title,alt,id,caption}))
-  if (!clips.length || clips.length !== markdown.match(/^## /gm)?.length) throw new Error('Check video cards')
-  for(const clip of clips){
-    for(const ext of ['jpg','mp4']){
-      if(!existsSync(join('docs/examples',clip.id+'.'+ext))) throw new Error('Missing media for '+clip.title)
-    }
-  }
-  return [
-    '---','layout: page','clips: '+JSON.stringify(clips),'---',
-    '<main class="handbook gallery">','',markdown.split('\n## ')[0],
-    '<DemoGallery />','','</main>'
-  ].join('\n')
-}
-
-function walk(dir='') {
-  for(const item of readdirSync(join('docs',dir),{withFileTypes:true})){
-    const file=join(dir,item.name)
-    if(item.isDirectory()){ walk(file); continue }
-    const src=join('docs',file)
-    const target=file.replace(/README\.md$/,'index.md')
-    const dest=join(out,/\.(mp4|jpg)$/.test(file)?'public':'',target)
+const source = path => readFileSync(join('docs', path), 'utf8').trim()
+const index = source('README.md')
+const sections = [...index.matchAll(/^## \[(.+?)\]\(([^)]+)\)\n\n(.+)$/gm)]
+const anchors = new Map()
+const book = sections.map(([, title, start, contents], n) => {
+  const id = dirname(start)
+  const pages = [...contents.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(([,label,ref]) => {
+    const [path,fragment] = ref.split('#')
+    const key = fragment ? slug(fragment) : path.replace(/\.md$/, '').replace('/README','/overview').replace('/','-')
+    if (anchors.has(ref)) throw Error('Duplicate entry: '+ref)
+    anchors.set(ref,key)
+    return {label, ref, path, fragment, id:key}
+  })
+  if (pages[0]?.path !== start) throw Error('Missing chapter introduction: '+title)
+  return {title,id,pages,number:'一二三'[n]}
+})
+if(book.length !== 3) throw Error('Expected three chapters in docs/README.md')
+rmSync(out,{force:true,recursive:true})
+mkdirSync(out)
+for(const path of readdirSync('docs',{recursive:true})){
+  if (path.endsWith('.md') && path !== 'README.md' && !anchors.has(path)) throw Error('Unlisted file: '+path)
+  if (/\.(mp4|jpg|svg)$/.test(path)){
+    const dest=join(out,'public',path)
     mkdirSync(dirname(dest),{recursive:true})
-    if(!file.endsWith('.md')){
-      if(/\.(svg|mp4|jpg)$/.test(file)) copyFileSync(src,dest)
-      continue
-    }
-    let text=readFileSync(src,'utf8').replace(/\]\(([^)\s:]*?)README\.md(?=[)#])/g,']($1index.md')
-    const title=text.match(/^# (.+)$/m)?.[1]
-    if(!title) throw new Error('Missing title in '+file)
-    chapters[target.slice(0,-3)]=title
-    if(target==='index.md') text=homepage(text)
-    if(target==='examples/index.md') text=gallery(text)
-    writeFileSync(dest,text)
+    copyFileSync(join('docs',path), dest)
   }
 }
-walk()
-writeFileSync(out+'/chapters.json',JSON.stringify(chapters))
+function render({path,fragment,id},number) {
+  let text = source(path)
+  if(path==='examples/README.md'){
+    const [intro,...blocks] = text.split(/^## /m)
+    if(!fragment) return intro.replace(/^# (.+)$/m,'**$1**').trim()
+    const block=blocks.find(s=>slug(s.split('\n')[0])===id)
+    if(!block) throw Error('Missing video chapter: '+id)
+    text='# '+block
+  }
+  text=text.replace(/^(##|###) /gm,'##$1 ')
+           .replace(/^# (.+)$/m,(_,title)=>'### '+number+'　'+title+' {#'+id+'}')
+  text=text.replace(/\]\(([^)\s:]+\.md(?:#[^)]*)?)\)/g,(_,ref)=>{
+    const name=posix.join(dirname(path),ref)
+    if(!anchors.has(name)) throw Error('Broken cross-reference in '+path+': '+ref)
+    return '](#'+anchors.get(name)+')'
+  })
+  text=text.replace(/\!\[([^\]]+)\]\(([^)]+\.svg)\)/g,'![$1](/'+dirname(path)+'/$2)')
+  text=text.replace(/^\[!\[([^\]]+)\]\((\d+)\.jpg\)\]\(\2\.mp4\)$/gm,
+    '<video controls playsinline preload="none" aria-label="$1" poster="/examples/$2.jpg" src="/examples/$2.mp4"></video>')
+  return text.trim()
+}
+const [title,summary]=index.split('\n\n')
+const md=[
+  '<section id="home" class="cover">',
+  '<h1>'+title.slice(2).replace('DiOS','<span>DiOS</span>')+'</h1>',
+  '<p>'+summary+'</p>','</section>'
+]
+const sidebar=[]
+for(const [n,ch] of book.entries()){
+  md.push('<section class="chapter">','<h2 id="'+ch.id+'"><span>第'+ch.number+'章</span>'+ch.title+'</h2>')
+  const children=[]
+  let i=0
+  for(const page of ch.pages){
+    const featured=page.path==='examples/README.md'&&!page.fragment
+    if(!featured) i++
+    const number=(n+1)+'.'+i
+    md.push(render(page,number))
+    if(!featured) children.push({title:page.label,id:page.id,number})
+  }
+  sidebar.push({title:ch.title,id:ch.id,number:'0'+(n+1),children})
+  md.push('</section>')
+}
+writeFileSync(out+'/index.md',md.join('\n\n')+'\n')
+writeFileSync(out+'/chapters.json',JSON.stringify(sidebar))
