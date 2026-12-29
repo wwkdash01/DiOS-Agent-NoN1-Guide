@@ -18,14 +18,14 @@ const book = sections.map(([, title, start, contents], n) => {
     return {label, ref, path, fragment, id:key}
   })
   if (pages[0]?.path !== start) throw Error('Missing chapter introduction: '+title)
-  return {title,id,pages,number:'一二三'[n]}
+  return {title,id,pages,number:'一二三四'[n]}
 })
-if(book.length !== 3) throw Error('Expected three chapters in docs/README.md')
+if(book.length !== 4) throw Error('Expected four chapters in docs/README.md')
 rmSync(out,{force:true,recursive:true})
 mkdirSync(out)
 for(const path of readdirSync('docs',{recursive:true})){
   if (path.endsWith('.md') && path !== 'README.md' && !anchors.has(path)) throw Error('Unlisted file: '+path)
-  if (/\.(mp4|jpg|svg)$/.test(path)){
+  if (/\.(mp4|jpg|png|svg)$/.test(path)){
     const dest=join(out,'public',path)
     mkdirSync(dirname(dest),{recursive:true})
     copyFileSync(join('docs',path), dest)
@@ -47,9 +47,13 @@ function render({path,fragment,id},number) {
     if(!anchors.has(name)) throw Error('Broken cross-reference in '+path+': '+ref)
     return '](#'+anchors.get(name)+')'
   })
-  text=text.replace(/\!\[([^\]]+)\]\(([^)]+\.svg)\)/g,'![$1](/'+dirname(path)+'/$2)')
-  text=text.replace(/^\[!\[([^\]]+)\]\((\d+)\.jpg\)\]\(\2\.mp4\)$/gm,
-    '<video controls playsinline preload="none" aria-label="$1" poster="/examples/$2.jpg" src="/examples/$2.mp4"></video>')
+  // Use the linked GitHub thumbnail as the player poster. Keep original media bytes.
+  text=text.replace(/^\[!\[([^\]]+)\]\(([^)]+\.(?:png|jpg))\)\]\(([^)]+\.mp4)\)$/gm,
+    (_,alt,poster,video) => {
+      const base = '/'+dirname(path)+'/'
+      return '<video controls playsinline preload="none" aria-label="'+alt+'" poster="'+base+poster+'" src="'+base+video+'"></video>'
+    })
+  text=text.replace(/!\[([^\]]+)\]\(([^)]+\.(?:svg|png|jpg))\)/g,'![$1](/'+dirname(path)+'/$2)')
   return text.trim()
 }
 const [title,summary]=index.split('\n\n')

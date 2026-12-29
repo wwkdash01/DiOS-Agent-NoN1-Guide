@@ -70,15 +70,15 @@ onUnmounted(() => {
 <template>
   <main class="not-found" v-if="page.isNotFound">
     <h1>找不到该章节</h1>
-    <a :href="withBase('/')">返回开发者手册</a>
+    <a :href="withBase('/')">返回产品与开发指南</a>
   </main>
   <div class="book" v-else @keydown.esc="expanded=false">
     <aside ref="sidebar">
       <button class="mobile" :aria-expanded="expanded" aria-controls="chapters" @click="expanded=!expanded">
-        开发者手册 <span>{{ expanded ? '收起' : '目录' }}</span>
+        产品与开发指南 <span>{{ expanded ? '收起' : '目录' }}</span>
       </button>
-      <nav id="chapters" :class="{expanded}" aria-label="手册目录" @click="expanded=false">
-        <a href="#home" :aria-current="active==='home'?'location':undefined">开发者手册</a>
+      <nav id="chapters" :class="{expanded}" aria-label="指南目录" @click="expanded=false">
+        <a href="#home" :aria-current="active==='home'?'location':undefined">产品与开发指南</a>
         <div v-for="ch in theme.chapters" :key="ch.id">
           <a :href="'#'+ch.id" :aria-current="active===ch.id?'location':undefined">
             <span>{{ ch.number }}</span>{{ ch.title }}
