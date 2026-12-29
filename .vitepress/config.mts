@@ -13,7 +13,7 @@ function section(text:string,dir:string,items:string[],collapsed=true){
 }
 const groups=[
  section('总览','',['index|项目全景与进度'],false),
- section('产品设计','product/',['index|产品愿景与里程碑','M1/design','M1/requirements'],false),
+ section('产品设计','product/',['index|产品愿景与里程碑','M1/requirements'],false),
  section('M1 用户故事','product/M1/',Array.from({length:8},(_,i)=>'US-0'+(i+1))),
  section('开发者手册','docs/',['index|接入方式','agentic-native/index','dios/index','diagent/index','non1/index','examples/index'],false),
  section('应用改造','docs/agentic-native/',['new','adapt','parity','handover','direct','extend']),
@@ -24,7 +24,7 @@ const groups=[
 ]
 for(const k in titles) if(!links.has(k))throw Error('Unlisted chapter: '+k)
 export default defineConfig({
- title:'DiOS · DiAgent · No.N1',lang:'zh-CN',description:'建设全景、开发者手册、产品与概要设计、工程规范',
+ title:'DiOS · DiAgent · No.N1',lang:'zh-CN',description:'建设全景、开发者手册、产品设计、工程规范',
  base:'/DiOS-Agent-NoN1-Guide/',srcDir:'.site',lastUpdated:false,
  markdown:{anchor:{slugify:slug},image:{lazyLoading:true}},
  themeConfig:{

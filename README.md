@@ -39,11 +39,11 @@
 |---|---|
 | [项目全景](#m1-建设全景) | 三方建设范围、当前波次与接收进度 |
 | [docs/](docs/README.md) | 开发者手册源文件与示例素材 |
-| [product/](product/README.md) | 产品目标、角色需求、用户故事与概要设计 |
+| [product/](product/README.md) | 产品目标、角色需求、用户故事与业务流程 |
 | [engineering/](engineering/README.md) | 工程工作流、开发规范与质量保障 |
 
 ## 快速开始
 
-- **上游作者**先看[用户故事](product/README.md#用户故事)，再看 [M1 概要设计](product/M1/design.md)。
+- **上游作者**先看[用户故事](product/README.md#用户故事)，再看[角色与需求](product/M1/requirements.md)。
 - **外部接入开发者**从[开发者手册](docs/README.md)开始。
 - **其他维护者**先看[工程规范](engineering/README.md)，再到 [GitHub Project](https://github.com/users/wwkdash01/projects/1) 查看任务与依赖。
