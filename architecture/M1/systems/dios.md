@@ -1,6 +1,6 @@
 # DiOS 运行治理
 
-[系统架构](../README.md) · [应用接入边界](../M1.md) · [部署与调用条件](../../developer/dios/admission.md)
+[系统架构](../../README.md) · [应用接入边界](../README.md) · [部署与调用条件](../../../docs/dios/admission.md)
 
 DiOS 为应用委托和异步任务提供两类运行入口。两类入口共用 Worker 的身份核验、资源管理、受管模型通道和工具通道。Service 请求直接进入服务入口，不经 Task 转发。
 
@@ -24,4 +24,4 @@ DiOS 为应用委托和异步任务提供两类运行入口。两类入口共用
 
 ## 验证边界
 
-[修订冻结与入口隔离](../../evidence/M1/G2.1/platform.md)和[登记、关闭与身份撤权](../../evidence/M1/G2.2/platform.md)有分项验证记录。后者使用平台内部调用，不能据此开放面向应用的受管 HTTP 派发。
+[修订冻结与入口隔离](../../../project/M1/waves/G2.1/platform.md)和[登记、关闭与身份撤权](../../../project/M1/waves/G2.2/platform.md)有分项验证记录。后者使用平台内部调用，不能据此开放面向应用的受管 HTTP 派发。

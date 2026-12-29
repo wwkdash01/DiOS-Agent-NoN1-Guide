@@ -1,14 +1,14 @@
 # 版本与兼容性
 
-[项目首页](README.md) · [开发者手册](developer/README.md)
+[项目首页](README.md) · [开发者手册](docs/README.md)
 
 M1 G2.2 适用于分项验收。接入前须核对受验版本、入口、部署许可和身份范围。完整跨系统联验尚未完成。
 
 | 功能 | 状态 | 验证范围 |
 |---|---|---|
-| 页面身份、权限变更与本人创建 | 局部验证 | [业务应用](evidence/M1/G2.2/business.md) |
-| 专用身份登记、实例配置、调用登记与停止 | 局部验证 | [运行平台](evidence/M1/G2.2/platform.md) |
-| 模型分片校验、独立文本答复与历史 | 局部验证 | [智能体服务](evidence/M1/G2.2/agent.md) |
+| 页面身份、权限变更与本人创建 | 局部验证 | [业务应用](project/M1/waves/G2.2/business.md) |
+| 专用身份登记、实例配置、调用登记与停止 | 局部验证 | [运行平台](project/M1/waves/G2.2/platform.md) |
+| 模型分片校验、独立文本答复与历史 | 局部验证 | [智能体服务](project/M1/waves/G2.2/agent.md) |
 | 应用内受管代办、跨页接管与个人直连闭环 | 未完成 | 尚缺完整链路验证 |
 | 数字员工派工与工作平台改造 | 设计中 | [M2](product/M2/README.md) 与 [M3](product/M3/README.md) |
 
@@ -16,12 +16,12 @@ M1 G2.2 适用于分项验收。接入前须核对受验版本、入口、部署
 
 ## M1 服务接入
 
-[逐项查看 G2.2 更新、章节和验证结果](evidence/M1/G2.2/changes.md)
+[逐项查看 G2.2 更新、章节和验证结果](project/M1/waves/G2.2/changes.md)
 
 | 批次 | 适用范围 | 验证与限制 |
 |---|---|---|
-| [G2.1 基线](evidence/M1/G2.1/README.md) | 修订冻结、入口声明、会话范围、业务库初始化和事务基础 | 作为后续操作前提。原阶段业务环境未取得许可，受限业务正例见下一批。 |
-| [G2.2 内部候审](evidence/M1/G2.2/README.md) | DiOS 受验组合 `d9bb9f0`，DiAgent 受验组合 `2413b15`，业务应用为与本批配套的持证实例 | 已验证[原生物料创建](developer/examples/material.md)、[页面资格](developer/examples/page.md)及[独立文本服务](developer/diagent/text.md)。受验组合编号仅供比对，不保证在公开仓可检出。 |
+| [G2.1 基线](project/M1/waves/G2.1/README.md) | 修订冻结、入口声明、会话范围、业务库初始化和事务基础 | 作为后续操作前提。原阶段业务环境未取得许可，受限业务正例见下一批。 |
+| [G2.2 内部候审](project/M1/waves/G2.2/README.md) | DiOS 受验组合 `d9bb9f0`，DiAgent 受验组合 `2413b15`，业务应用为与本批配套的持证实例 | 已验证[原生物料创建](docs/examples/material.md)、[页面资格](docs/examples/page.md)及[独立文本服务](docs/diagent/text.md)。受验组合编号仅供比对，不保证在公开仓可检出。 |
 
 [应用与服务绑定](https://github.com/HQIT/DiOS/pull/105)和[修订冻结](https://github.com/HQIT/DiOS/pull/101)分别有上游接收记录。每项以实际接收内容为界。后续运行登记、撤权与派发能力不能从前置项的接收状态推算。
 

@@ -1,8 +1,20 @@
 # G2.1　初始部署与隔离
 
-[阶段验收](../../README.md) · [下一波 G2.2](../G2.2/README.md)
+[波次索引](../README.md) · [下一波 G2.2](../G2.2/README.md)
 
 **2026 年 12 月 28 日**，六份交付通过限定范围验收并完成内部合入。逐仓比对后的合入文件树和受验文件树一致。DiOS 以 O1a 为基线，DiAgent 叠加 D1a、DL1，业务应用依次叠加 GDB1、GA1、GE1。
+
+## 本波建设范围
+
+![本波涉及的目标架构模块](assets/scope.svg)
+
+## 局部设计与依赖
+
+![本波各增量的作用与前置关系](assets/detail.svg)
+
+[DiOS 任务](../../work-packages/dios.md) · [DiAgent 任务](../../work-packages/diagent.md) · [完整依赖](../../dependencies.md) · [开发与接收](../../README.md)
+
+## 分项验证
 
 | 使用者 | 验收任务 | 关联 PR | 核验方式 |
 | --- | --- | --- | --- |

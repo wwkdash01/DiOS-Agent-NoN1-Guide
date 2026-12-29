@@ -21,7 +21,7 @@ BPMN 图中，带加号的圆角矩形表示折叠子流程，带叉号的菱形
 
 ## 每波的文档交付
 
-产品负责人维护[里程碑范围](../product/README.md)，设计负责人补充架构依据。开发负责人逐项检查[开发者手册](../developer/README.md)受到的影响，将实测结果写入[验收记录](../evidence/README.md)。维护者按[文档维护规则](standards/documentation.md)核对章节、版本、公开范围和失效条件。
+产品负责人维护[里程碑范围](../product/README.md)，设计负责人补充架构依据。开发负责人逐项检查[开发者手册](../docs/README.md)受到的影响，将实测结果写入[验收记录](../project/M1/waves/README.md)。维护者按[文档维护规则](standards/documentation.md)核对章节、版本、公开范围和失效条件。
 
 ## 里程碑、波次与缺陷分别登记
 

@@ -2,13 +2,13 @@
 
 本项目支持个人通过通用 Agent 办理业务、企业在业务应用中集成智能助理，以及通过数字员工平台分派和管理工作。
 
-本仓库集中维护三个项目的产品设计、技术架构、工程规范与验收记录。
+本仓库集中维护三个项目的产品设计、技术架构、工程建设、协作规范与验收记录。
 
 ## 里程碑与当前进展
 
 | 里程碑 | 主要目标 | 当前阶段 | 开发进度 | 接收进度 |
 |---|---|---|---|---|
-| **M1** | 实现 Agentic Native 业务应用改造，支持个人 Agent 直连与应用内助理代办 | G2.2 开发与验证 | **3/65** | **1/65** |
+| [**M1**](project/M1/README.md) | 实现 Agentic Native 业务应用改造，支持个人 Agent 直连与应用内助理代办 | G2.2 开发与验证 | **3/65** | **1/65** |
 | **M2** | 实现工作分派、异步执行、跨轮协作、人工介入与成果验收 | G0 产品设计 | — | — |
 | **M3** | 支持通过应用助理完成数字员工的工作分派、介入与验收 | G0 产品设计 | — | — |
 
@@ -31,11 +31,12 @@
 |---|---|
 | [product/](product/README.md) | 产品愿景、里程碑规划、用户故事、业务流程。 |
 | [architecture/](architecture/README.md) | 总体架构、各系统内部架构、模块职责、接口契约与技术决策。 |
+| [project/](project/README.md) | 建设全景、工作包与依赖、开发波次、分项验证及上游接收进度。 |
+| [acceptance/](acceptance/README.md) | 里程碑联合验收、版本组合与交付结论。 |
 | [engineering/](engineering/README.md) | 研发工作流、协作机制、设计评审、开发交付、质量控制与版本管理。 |
-| [evidence/](evidence/README.md) | 各里程碑的验收条件、测试环境、验证过程、实际结果及已知限制。 |
 
 ## 快速开始
 
 - **上游作者**：[用户故事](product/M1/user-stories/README.md) → [产品目标与里程碑](product/README.md) → [系统架构](architecture/README.md)
-- **外部接入开发者**：[开发者文档](developer/README.md)
-- **其他维护者**：[工程规范](engineering/README.md) → [验收记录](evidence/README.md)
+- **外部接入开发者**：[开发者文档](docs/README.md)
+- **其他维护者**：[工程规范](engineering/README.md) → [建设全景](project/M1/README.md) → [联合验收](acceptance/README.md)

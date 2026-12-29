@@ -12,6 +12,10 @@ function add(file){
     return
   }
   let s=readFileSync(file,'utf8')
+  if(file.startsWith('docs/')) s=s.replaceAll('evidence/M1/', 'project/M1/waves/')
+    .replaceAll('evidence/README.md','project/M1/waves/README.md')
+    .replaceAll('architecture/M1.md','architecture/M1/README.md')
+    .replaceAll('architecture/diagent/README.md','architecture/M1/systems/diagent.md')
   const title=s.match(/^# (.+)$/m)?.[1]
   if(!title) throw new Error('Missing title in '+file)
   chapters[target.slice(0,-3)]=title
@@ -29,10 +33,10 @@ function walk(dir){
   for(const f of readdirSync(dir,{withFileTypes:true})){
     const name=join(dir,f.name)
     if(f.isDirectory()) walk(name)
-    else if(f.isFile()) add(name)
+    else if(f.isFile() && !['architecture/M1.md','architecture/diagent/README.md'].includes(name)) add(name)
   }
 }
 add('README.md')
 add('CHANGELOG.md')
-for(const d of ['product','architecture','developer','engineering','evidence']) walk(d)
+for(const d of ['product','architecture','docs','engineering','project','acceptance']) walk(d)
 writeFileSync(out+'/chapters.json',JSON.stringify(chapters))
