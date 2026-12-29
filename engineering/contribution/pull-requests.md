@@ -1,8 +1,6 @@
 # DiOS 与 DiAgent 贡献范围及 PR 接收条件
 
-本章适用于向 DiOS 和 DiAgent 提交变更的贡献者。每份拉取请求（Pull Request，PR）须说明变更依据、单独合入后的系统状态、验证结果和回退条件。上游接收以目标分支的实际内容为准。
-
-以下约定用于本项目向 DiOS 和 DiAgent 准备贡献。提交给目标仓库时，同时遵循该仓库的贡献规范。相关工程背景见 [DiOS 工程手册](https://github.com/HQIT/DiOS/blob/b9e55ce759d600c1059d06c61a27a67ef809d6c8/docs/engineering/handbook.md)。
+向 DiOS 和 DiAgent 提交的拉取请求（Pull Request，PR）须说明变更依据、单独合入后的系统状态、验证结果和回退条件。本项目按以下流程准备贡献，同时遵循目标仓库的规范。上游接收以目标分支的实际内容为准。相关工程背景见 [DiOS 工程手册](https://github.com/HQIT/DiOS/blob/b9e55ce759d600c1059d06c61a27a67ef809d6c8/docs/engineering/handbook.md)。
 
 ## 最小变更范围
 
