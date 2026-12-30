@@ -79,18 +79,13 @@ td:nth-child(2) {min-width:7em}
 td code {font-size:13px;background:transparent;border:0;padding:0}
 tr:last-child td {border-bottom:0}
 tbody tr:hover {background:var(--bg)}
-main img {width:100%;height:auto;margin:10px auto;display:block;cursor:zoom-in;
+main img {width:100%;height:auto;margin:10px auto;display:block;
   border:1px solid var(--rule);border-radius:var(--radius);padding:9px}
-dialog {border:0;padding:8px 16px 16px;max-width:95vw;max-height:96vh;margin:auto;border-radius:8px}
-dialog::backdrop {background:rgba(14,24,39,.72)}
-dialog img {display:block;width:min(920px,90vw);min-width:615px;cursor:zoom-out}
-dialog button {display:block;position:sticky;top:0;left:0;padding:4px 8px;background:white}
 video {width:100%;max-height:70vh;aspect-ratio:32/23;display:block;border-radius:var(--radius);
   border:1px solid var(--rule);background:var(--bg)}
 video[src*="/examples/0"] {aspect-ratio:8/5}
-video[src*="/product/media/"],video[src$="/03.mp4"] {aspect-ratio:16/9}
+video[src*="/product/media/"],video[src$="/03.mp4"],video[src$="/05.mp4"] {aspect-ratio:16/9}
 video[src$="/multi.mp4"] {aspect-ratio:32/15}
-details img[src*="/product/media/"] {width:calc(100% - 24px);padding:0;aspect-ratio:16/9}
 p:has(>video)+p {margin-top:9px;color:var(--sub);font-size:15px}
 .not-found {padding-top:64px}
 @media(max-width:940px){
