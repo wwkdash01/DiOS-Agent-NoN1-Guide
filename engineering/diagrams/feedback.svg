@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="408" viewBox="0 0 960 408" role="img" aria-labelledby="title desc">
-<title id="title">上游实质修改的中断与恢复</title><desc id="desc">已核实的实质修改中断旧计划，停工后并行完成沟通处置和技术评估，审定后冻结新版并核准恢复。</desc>
+<title id="title">上游实质修改的中断与恢复</title><desc id="desc">已核实的实质修改中断旧计划，停工后并行完成沟通处置和技术评估，审定后冻结新版并按授权恢复。</desc>
 <defs>
 <marker id="arr" markerHeight="7" markerWidth="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#40586e"/></marker>
 <marker id="msg" markerHeight="7" markerWidth="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="white" stroke="#40586e"/></marker>
@@ -61,7 +61,7 @@
 <text x="841" y="270.1" font-size="15" fill="#1f2937" font-weight="500">批准</text>
 <rect x="830" y="284" width="104" height="66" rx="10" fill="#e7f2ff" stroke="#2672b6" stroke-width="1.6"/>
 <text x="882" y="309.4" font-size="16" fill="#2672b6" font-weight="600">协调方</text>
-<text x="882" y="334.5" font-size="19" fill="#1f2937" font-weight="500">核准恢复</text>
+<text x="882" y="334.5" font-size="19" fill="#1f2937" font-weight="500">按授权恢复</text>
 <path d="M882 350V361" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
 <circle cx="882" cy="374" r="11" fill="white" stroke="#40586e" stroke-width="4"/>
 <path d="M809 174V138H522V155" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>

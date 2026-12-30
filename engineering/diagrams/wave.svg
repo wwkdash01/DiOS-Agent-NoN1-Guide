@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="684" viewBox="0 0 1040 684" role="img" aria-labelledby="title desc">
-<title id="title">单波工程流程</title><desc id="desc">十二步按计划、实施、独立复验、部署验收、交付五个环节执行。计划、成果与最终交付由项目决策人审阅。</desc>
+<title id="title">单波工程流程</title><desc id="desc">十二步按计划、实施、独立复验、按需验收、交付五个环节执行。计划、成果与最终交付由项目决策人审阅。</desc>
 <defs>
 <marker id="arr" markerHeight="7" markerWidth="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#40586e"/></marker>
 <marker id="msg" markerHeight="7" markerWidth="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="white" stroke="#40586e"/></marker>
@@ -66,7 +66,7 @@
 <text x="162" y="265.1" font-size="15" fill="#1f2937" font-weight="500">通过</text>
 <rect x="178" y="309" width="208" height="66" rx="10" fill="#e7f2ff" stroke="#2672b6" stroke-width="1.6"/>
 <text x="282" y="334.4" font-size="16" fill="#2672b6" font-weight="600">07　独立评审方</text>
-<text x="282" y="359.5" font-size="19" fill="#1f2937" font-weight="500">四层实测与手册验证</text>
+<text x="282" y="359.5" font-size="19" fill="#1f2937" font-weight="500">四层分析与风险实测</text>
 <path d="M386 342H534" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
 <path d="M536 342l21 -21l21 21l-21 21Z" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round"/>
 <path d="M550 335l14 14M550 349l14 -14" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round"/>
@@ -77,13 +77,13 @@
 <text x="660" y="328.1" font-size="15" fill="#1f2937" font-weight="500">修订或补证</text>
 <path d="M835 309V289H282V307" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
 <path d="M557 363V391H207V441" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
-<text x="473" y="379.1" font-size="15" fill="#1f2937" font-weight="500">通过且已获部署授权</text>
+<text x="473" y="379.1" font-size="15" fill="#1f2937" font-weight="500">独立复验通过</text>
 <rect x="125" y="443" width="164" height="66" rx="10" fill="#f6f8fa" stroke="#587187" stroke-width="1.6"/>
 <text x="207" y="468.4" font-size="16" fill="#587187" font-weight="600">08　开发方</text>
-<text x="207" y="493.5" font-size="19" fill="#1f2937" font-weight="500">部署受验版本</text>
+<text x="207" y="493.5" font-size="19" fill="#1f2937" font-weight="500">按需部署与冒烟</text>
 <rect x="344" y="443" width="164" height="66" rx="10" fill="#f6f8fa" stroke="#587187" stroke-width="1.6"/>
 <text x="426" y="468.4" font-size="16" fill="#587187" font-weight="600">09　开发方</text>
-<text x="426" y="493.5" font-size="19" fill="#1f2937" font-weight="500">核实用户操作</text>
+<text x="426" y="493.5" font-size="19" fill="#1f2937" font-weight="500">按需验收交互</text>
 <rect x="563" y="443" width="164" height="66" rx="10" fill="#f6f8fa" stroke="#587187" stroke-width="1.6"/>
 <text x="645" y="468.4" font-size="16" fill="#587187" font-weight="600">10　开发与规划方</text>
 <text x="645" y="493.5" font-size="19" fill="#1f2937" font-weight="500">汇总证据与校准</text>
@@ -97,7 +97,7 @@
 <path d="M973 476l21 -21l21 21l-21 21Z" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round"/>
 <path d="M987 469l14 14M987 483l14 -14" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round"/>
 <path d="M994 455V423H645V441" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
-<text x="892" y="441.8" font-size="14" fill="#1f2937" font-weight="500">材料退回</text>
+<text x="874" y="438.1" font-size="14" fill="#1f2937" font-weight="500">材料退回</text>
 <path d="M994 497V610H793" stroke="#40586e" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#arr)"/>
 <text x="963" y="532.1" font-size="15" fill="#1f2937" font-weight="500">批准</text>
 <rect x="565" y="577" width="226" height="66" rx="10" fill="#f6f8fa" stroke="#587187" stroke-width="1.6"/>
