@@ -14,12 +14,12 @@ BPMN 图中，带加号的圆角矩形表示折叠子流程，带叉号的菱形
 | [G1 技术设计](workflow/g1-design.md) | 接收基线、架构与契约、[十项送审标准](workflow/g1-design.md#技术设计送审标准)、独立静态审查 | 技术设计版 |
 | [G2.0 交付规划](workflow/g2-planning.md) | 完整功能独立复核、PR 拆分、依赖与提审顺序 | 交付计划版 |
 | [G2.x 逐波开发](workflow/g2-delivery.md) | 逐份 PR 设计、测试驱动开发、代码复审、集成冒烟和独立实测 | 单波候选版 |
-| [G2.x 阶段验收](workflow/acceptance.md) | 实际页面、手册、部署记录、验收报告和各份业务仓 PR 正文 | 验收部署版 |
+| [G2.x 阶段验收](workflow/acceptance.md) | 实际页面、手册、部署记录、验收报告和各份 PR 正文 | 验收部署版 |
 | [G3 里程碑联验](workflow/g3-release.md) | 端到端业务事实、权限隔离、残余风险和发布决定 | 最终接收组合 |
 
 ## 文档与示例版本
 
-[项目首页](../README.md)、产品设计、工程规范和[指南源文件](../docs/README.md)统一按[手册仓维护流程](standards/documentation.md#手册仓维护流程)在 `main` 上更新。业务交付时，分别核对手册提交、[在线指南](https://wwkdash01.github.io/DiOS-Agent-NoN1-Guide/)部署记录和[参考应用](https://github.com/wwkdash01/agentic-native-example)版本。实测结果与限制随业务仓 PR 和验收记录维护。
+[产品设计](../product/README.md)说明预期行为，[在线指南](https://wwkdash01.github.io/DiOS-Agent-NoN1-Guide/)提供操作与接入示例。核实已交付能力时，按[版本核对与引用](standards/documentation.md)查阅相关 PR、受测代码及验收结果。
 
 ## 里程碑、波次与缺陷分别登记
 
@@ -59,10 +59,9 @@ Q1–Q6 是核查关键前提的六个时点，随所属阶段集中审阅。独
 - **收到上游反馈**　[反馈与重规划](contribution/upstream-feedback.md)区分等待评审、实际接收和实质性修改要求，决定是否暂停并重排计划。
 - **发现重大漏检**　[缺陷逃逸分析](review/defect-escape.md)分别定位缺陷成因和漏检原因，复核修复与预防措施的有效性。
 
-## 维护与引用
+## 贡献与引用
 
 | 模块 | 内容 | 适用范围 |
 | --- | --- | --- |
 | [分支、增量和 PR 编写规范](contribution/pull-requests.md) | 变更范围、正文、[上游提交](contribution/pull-requests.md#上游提交与回读)与接收条件 | 贡献仓库与上游仓库 |
-| [进度通知](workflow/g2-delivery.md#进度通知) | 逐份登记、即时与定时发送、[进度计算](workflow/g2-delivery.md#工程进度与汇报进度)及回执核对 | PR 更新与上游评审反馈 |
-| [文档分工、变更控制与固定引用](standards/documentation.md) | 章节归属、修订责任及版本引用 | 文档、站点与参考应用 |
+| [版本核对与引用](standards/documentation.md) | 用户故事、指南与示例的适用版本及[固定引用](standards/documentation.md#在-pr-中引用固定版本) | 代码评审与复现 |

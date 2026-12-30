@@ -46,5 +46,4 @@
 
 - **上游作者**　[用户故事](product/README.md#用户故事) · [角色与需求](product/M1/requirements.md)
 - **外部接入开发者**　[DiOS 产品与开发指南](https://wwkdash01.github.io/DiOS-Agent-NoN1-Guide/)
-- **手册维护者**　[在 main 上更新与发布手册](engineering/standards/documentation.md#手册仓维护流程)
-- **业务仓贡献者**　[工程规范](engineering/README.md) · [开发任务与依赖](https://github.com/users/wwkdash01/projects/1)
+- **其他维护者**　[工程规范](engineering/README.md) · [任务与依赖](https://github.com/users/wwkdash01/projects/1)
