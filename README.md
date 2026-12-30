@@ -31,8 +31,6 @@
 | [DiOS](https://github.com/wwkdash01/DiOS/issues/1) | 调用登记与关闭、主体绑定与撤权、身份目录、本人委托和配置隔离 | 7/45 | 1/45 |
 | [DiAgent](https://github.com/wwkdash01/DiAgent/issues/1) | 模型响应分片校验、单答复与会话历史 | 4/20 | 0/20 |
 
-[GitHub Project](https://github.com/users/wwkdash01/projects/1) 按公开增量编号去重。开发进度统计开发仓已合入项，接收进度统计上游已合入项。业务应用不计入公开分母，已接收的[应用绑定 #105](https://github.com/HQIT/DiOS/pull/105)单列。
-
 ## 仓库内容
 
 | 入口 | 内容 |
