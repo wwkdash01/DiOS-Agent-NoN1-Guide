@@ -16,4 +16,4 @@
 
 ## [参考案例](examples/README.md)
 
-[场景演示](examples/README.md) · [智能体创建与运行管理](examples/README.md#us-01-智能体创建与运行管理) · [应用接入凭据管理](examples/README.md#us-02-应用接入凭据管理) · [业务应用接入与管理](examples/README.md#us-03-业务应用接入与管理) · [应用助理 Agent 业务代办](examples/README.md#us-04-应用助理-agent-业务代办) · [通用 Agent 业务代办](examples/README.md#us-05-通用-agent-业务代办) · [业务操作确认与人工接管](examples/README.md#us-06-业务操作确认与人工接管) · [业务办理异常与恢复](examples/README.md#us-07-业务办理异常与恢复) · [智能体调用记录与执行追踪](examples/README.md#us-08-智能体调用记录与执行追踪)
+[场景演示](examples/README.md) · [业务应用接入与管理](examples/README.md#us-03-业务应用接入与管理) · [应用助理 Agent 业务代办](examples/README.md#us-04-应用助理-agent-业务代办) · [通用 Agent 业务代办](examples/README.md#us-05-通用-agent-业务代办) · [业务操作确认与人工接管](examples/README.md#us-06-业务操作确认与人工接管) · [业务办理异常与恢复](examples/README.md#us-07-业务办理异常与恢复)

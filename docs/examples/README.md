@@ -1,21 +1,5 @@
 # 参考案例
 
-## US-01 智能体创建与运行管理
-
-管理员为业务应用创建 Service 智能体，选择模型，配置工具并启动服务。卡片显示服务从停止到可用的状态变化。
-
-[![创建智能体并在卡片上启动服务](../product/media/agents.png)](../product/media/agent.mp4)
-
-[用户故事 US-01](https://github.com/wwkdash01/DiOS-Agent-NoN1-Guide/blob/main/product/M1/US-01.md) · [服务配置与运行状态](../product/agents.md)
-
-## US-02 应用接入凭据管理
-
-管理员为指定应用签发具名凭据，并在列表中核对状态。确认凭据已激活后，将服务地址和凭据交给业务应用管理员。
-
-[![为指定应用签发具名凭据并查看状态](../product/media/credentials.png)](../product/media/credential.mp4)
-
-[用户故事 US-02](https://github.com/wwkdash01/DiOS-Agent-NoN1-Guide/blob/main/product/M1/US-02.md) · [凭据签发、领取与交付](../product/credentials.md)
-
 ## US-03 业务应用接入与管理
 
 工作区的助理入口处于灰色状态。管理员在系统参数中验证服务地址和凭据并保存，用户随即可以在原页面打开助理。
@@ -60,9 +44,15 @@
 
 ## US-05 通用 Agent 业务代办
 
-用户已授权个人 Agent 直连业务应用。无需打开业务网页，用户就能在同一会话中筛查、核算并另存修正版，核对新记录的归属和创建次数。
+用户完成企业身份认证并授权后，任何支持 MCP 的 Agent 都可以在用户的权限范围内调用业务应用开放的工具。即使没有打开业务网页，用户也能在原会话中办理业务。
 
-[![通用 Agent 在原会话中返回核算结果和新记录，原记录保持不变](05.jpg)](05.mp4)
+左侧 Agent 查询包装物料时，右侧业务页面保持原状。用户要求将 `BASE-1` 另存为 `BASE-FIX`，把每层 2 台改为 4 台。右侧空闲页面随即打开表单，同步显示填写过程。
+
+用户在右侧接管后，所有参与页面停止自动填写，已填内容保留。左侧会话显示接管结果。用户将料号改为 `BASE-FIX-A` 并手动保存，原物料保持不变。
+
+[![通用 Agent 发起代办，业务页面同步填写，用户接管后修改料号并保存](05.jpg)](05.mp4)
+
+本例通过交互原型模拟 MCP 调用和页面同步。
 
 [用户故事 US-05](https://github.com/wwkdash01/DiOS-Agent-NoN1-Guide/blob/main/product/M1/US-05.md) · [后端业务能力 MCP 化](../agentic-native/mcp.md) · [身份认证与授权边界](../agentic-native/authorization.md)
 
@@ -103,11 +93,3 @@
 [![补充信息后只处理剩余一项](33.jpg)](33.mp4)
 
 [用户故事 US-07](https://github.com/wwkdash01/DiOS-Agent-NoN1-Guide/blob/main/product/M1/US-07.md) · [操作一致性与异常恢复](../agentic-native/coordination.md)
-
-## US-08 智能体调用记录与执行追踪
-
-管理员对比两次请求。第一笔的主要耗时来自模型调用，第二笔在网关鉴权时被拒绝，没有进入模型执行阶段。
-
-[![定位慢请求，对比模型和工具耗时，再检查网关鉴权失败](../product/media/requests.png)](../product/media/trace.mp4)
-
-[用户故事 US-08](https://github.com/wwkdash01/DiOS-Agent-NoN1-Guide/blob/main/product/M1/US-08.md) · [调用记录与执行追踪](../product/tracing.md)

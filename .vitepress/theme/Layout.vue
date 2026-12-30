@@ -6,9 +6,6 @@ const { page, theme } = useData()
 const active = ref('home')
 const expanded = ref(false)
 const sidebar = ref<HTMLElement>()
-const viewer = ref<HTMLDialogElement>()
-const imageUrl = ref('')
-const imageAlt = ref('')
 let headings: HTMLElement[] = []
 let frame = 0
 
@@ -36,13 +33,6 @@ function locate() {
 
 function schedule() {
   if (!frame) frame = requestAnimationFrame(locate)
-}
-
-function openFigure(event: MouseEvent) {
-  if (!(event.target instanceof HTMLImageElement)) return
-  imageUrl.value = event.target.currentSrc
-  imageAlt.value = event.target.alt
-  viewer.value?.showModal()
 }
 
 function pauseOthers(event: Event) {
@@ -90,12 +80,8 @@ onUnmounted(() => {
         </div>
       </nav>
     </aside>
-    <main class="vp-doc" id="VPContent" @click="openFigure" @play.capture="pauseOthers">
+    <main class="vp-doc" id="VPContent" @play.capture="pauseOthers">
       <Content />
     </main>
-    <dialog ref="viewer" :aria-label="imageAlt" @click="viewer?.close()">
-      <button>关闭 ×</button>
-      <img :src="imageUrl || undefined" :alt="imageAlt">
-    </dialog>
   </div>
 </template>
