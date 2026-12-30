@@ -1,8 +1,6 @@
 name: Documentation
 on:
   push:
-    branches: [main, docs/guide-v1]
-  pull_request:
     branches: [main]
   workflow_dispatch:
 
@@ -28,10 +26,7 @@ jobs:
           path: .vitepress/dist
   deploy:
     needs: build
-    if: >-
-      github.ref == 'refs/heads/main' ||
-      (github.event_name == 'push' && github.ref == 'refs/heads/docs/guide-v1' &&
-       github.event.created && github.event.head_commit.message == 'docs: 发布技术文档首版预览')
+    if: github.ref == 'refs/heads/main'
     permissions:
       pages: write
       id-token: write

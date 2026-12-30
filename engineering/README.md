@@ -14,12 +14,12 @@ BPMN 图中，带加号的圆角矩形表示折叠子流程，带叉号的菱形
 | [G1 技术设计](workflow/g1-design.md) | 接收基线、架构与契约、[十项送审标准](workflow/g1-design.md#技术设计送审标准)、独立静态审查 | 技术设计版 |
 | [G2.0 交付规划](workflow/g2-planning.md) | 完整功能独立复核、PR 拆分、依赖与提审顺序 | 交付计划版 |
 | [G2.x 逐波开发](workflow/g2-delivery.md) | 逐份 PR 设计、测试驱动开发、代码复审、集成冒烟和独立实测 | 单波候选版 |
-| [G2.x 阶段验收](workflow/acceptance.md) | 实际页面、手册、部署记录、验收报告和各份 PR 正文 | 验收部署版 |
+| [G2.x 阶段验收](workflow/acceptance.md) | 实际页面、手册、部署记录、验收报告和各份业务仓 PR 正文 | 验收部署版 |
 | [G3 里程碑联验](workflow/g3-release.md) | 端到端业务事实、权限隔离、残余风险和发布决定 | 最终接收组合 |
 
 ## 文档与示例版本
 
-[项目首页](../README.md)汇总已确认的建设进度。实测结果与限制随原仓 PR 和验收记录维护。[文档源文件](../docs/README.md)、[在线指南](https://wwkdash01.github.io/DiOS-Agent-NoN1-Guide/)和[参考应用](https://github.com/wwkdash01/agentic-native-example)分别核对版本。纯文档修订可独立交付。各波按[文档维护规则](standards/documentation.md)核对实际影响和适用范围。
+[项目首页](../README.md)、产品设计、工程规范和[指南源文件](../docs/README.md)统一按[手册仓维护流程](standards/documentation.md#手册仓维护流程)在 `main` 上更新。业务交付时，分别核对手册提交、[在线指南](https://wwkdash01.github.io/DiOS-Agent-NoN1-Guide/)部署记录和[参考应用](https://github.com/wwkdash01/agentic-native-example)版本。实测结果与限制随业务仓 PR 和验收记录维护。
 
 ## 里程碑、波次与缺陷分别登记
 
