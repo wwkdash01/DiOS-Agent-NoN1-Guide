@@ -38,6 +38,7 @@
 | [项目全景](#m1-建设全景) | 三方建设范围、当前波次与接收进度 |
 | [docs/](docs/README.md) | 《DiOS 产品与开发指南》源文件、截图与演示视频 |
 | [product/](product/README.md) | 产品目标、角色需求、用户故事与业务流程 |
+| [architecture/](architecture/README.md) | 技术架构、SDK 与协议选型、接口与授权契约 |
 | [engineering/](engineering/README.md) | 工程工作流、开发规范与质量保障 |
 
 ## 快速开始
